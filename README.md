@@ -12,6 +12,8 @@ All fares are calculated in **Australian dollars (AUD)** for real group sizes (2
 - [Hop-On Hop-Off Sydney Harbour passes](https://sydneycruises.co/hop-on-hop-off-sydney-harbour?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
 - [Taronga Zoo ferry & zoo entry combos](https://sydneycruises.co/taronga-zoo-ferry-cruises?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
 - [Private Sydney Harbour boat & yacht charters (A$1,480 to A$3,250 per boat)](https://sydneycruises.co/private-sydney-harbour-boat-charters?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
+- [Private boat vs shared cruise group calculator (2 to 14 guests, live AUD)](https://sydneycruises.co/private-boat-vs-shared-cruises?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
+- [Sydney Cruise Ship Terminal harbour cruises (Overseas Passenger Terminal & White Bay)](https://sydneycruises.co/sydney-cruise-ship-terminal-harbour-cruises?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
 - [Best Sydney Harbour cruises 2027 ranked table](https://sydneycruises.co/best-sydney-harbour-cruises?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
 - [Hour-by-hour departure timetable](https://sydneycruises.co/sydney-harbour-cruise-times?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
 - [Australia Day 26 January 2027 cruises](https://sydneycruises.co/australia-day?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
@@ -134,3 +136,7 @@ Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydn
 ## License
 
 Data in `data/` is published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to [Sydney Cruises](https://sydneycruises.co/?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027). Live seat availability and final totals are always confirmed on the seller's checkout page.
+
+## Markdown Content Negotiation & AI Discovery
+
+Every public page on `sydneycruises.co` supports `Accept: text/markdown` content negotiation (rewriting to `/api/markdown`) with `X-Markdown-Tokens` and HTTP `Link` headers pointing to the live Streamable HTTP MCP server (`https://sydneycruises.co/api/mcp`) and open dataset API (`https://sydneycruises.co/api/dataset`).
