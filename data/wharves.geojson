@@ -1,0 +1,158 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sydney Harbour Cruise Boarding Wharves",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21009,
+          -33.8569
+        ]
+      },
+      "properties": {
+        "id": "cove",
+        "name": "Campbell’s Cove Jetty",
+        "short_name": "Campbell’s Cove",
+        "area": "The Rocks",
+        "walking_directions": "Follow the waterfront past the Overseas Passenger Terminal towards the Park Hyatt. Look for the tall ships at Campbell’s Cove.",
+        "cruise_count": 7,
+        "guide_url": "https://sydneycruises.co/campbells-cove?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20128,
+          -33.86891
+        ]
+      },
+      "properties": {
+        "id": "nine",
+        "name": "King Street Wharf 9",
+        "short_name": "King St 9",
+        "area": "Darling Harbour",
+        "walking_directions": "Walk along the Darling Harbour waterfront towards the aquarium. Find the number 9 and check it against your boarding pass.",
+        "cruise_count": 2,
+        "guide_url": "https://sydneycruises.co/king-street-wharf-9?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20165,
+          -33.86965
+        ]
+      },
+      "properties": {
+        "id": "aquarium",
+        "name": "Aquarium Wharf",
+        "short_name": "Aquarium Wharf",
+        "area": "Darling Harbour",
+        "walking_directions": "Walk along the Darling Harbour promenade beside SEA LIFE Sydney Aquarium and WILD LIFE Sydney Zoo. Meet your crew at Aquarium Wharf.",
+        "cruise_count": 1,
+        "guide_url": "https://sydneycruises.co/aquarium-wharf?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21002,
+          -33.8605
+        ]
+      },
+      "properties": {
+        "id": "quay",
+        "name": "Circular Quay Wharf 6",
+        "short_name": "Wharf 6",
+        "area": "Circular Quay",
+        "walking_directions": "From Circular Quay station, face the water and turn left towards The Rocks. Check in at the Wharf 6 ticket office.",
+        "cruise_count": 7,
+        "guide_url": "https://sydneycruises.co/circular-quay-wharf-6?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.21255,
+          -33.86008
+        ]
+      },
+      "properties": {
+        "id": "east",
+        "name": "Eastern Pontoon",
+        "short_name": "Eastern Pontoon",
+        "area": "Circular Quay",
+        "walking_directions": "Walk along the water from Circular Quay station towards the Opera House. Look for the pontoon beside the promenade, beyond the numbered ferry wharves.",
+        "cruise_count": 6,
+        "guide_url": "https://sydneycruises.co/eastern-pontoon?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20075,
+          -33.86613
+        ]
+      },
+      "properties": {
+        "id": "king",
+        "name": "King Street Wharf 1",
+        "short_name": "King St 1",
+        "area": "Darling Harbour",
+        "walking_directions": "Walk north along the Darling Harbour waterfront to the ticket office opposite King Street Wharf 1. Barangaroo Wharf 1 is a separate ferry stop.",
+        "cruise_count": 7,
+        "guide_url": "https://sydneycruises.co/king-street-wharf-1?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2159,
+          -33.85785
+        ]
+      },
+      "properties": {
+        "id": "steps",
+        "name": "Man O’ War Steps",
+        "short_name": "Man O’ War Steps",
+        "area": "Bennelong Point",
+        "walking_directions": "Walk around the Opera House forecourt towards the Royal Botanic Garden. The steps are on the garden side of the Opera House.",
+        "cruise_count": 1,
+        "guide_url": "https://sydneycruises.co/man-o-war-steps?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20098,
+          -33.8672
+        ]
+      },
+      "properties": {
+        "id": "darling",
+        "name": "King Street Wharf",
+        "short_name": "King St",
+        "area": "Darling Harbour",
+        "walking_directions": "Head to the King Street waterfront at Darling Harbour. The pin marks the precinct. Follow the wharf number on your boarding pass.",
+        "cruise_count": 8,
+        "guide_url": "https://sydneycruises.co/king-street-wharf?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027"
+      }
+    }
+  ]
+}
