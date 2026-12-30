@@ -16,6 +16,29 @@ All fares are calculated in **Australian dollars (AUD)** for real group sizes (2
 - [AI/LLM plain-text catalog (/llms.txt)](https://sydneycruises.co/llms.txt) and [/llms-full.txt](https://sydneycruises.co/llms-full.txt)
 - International guides: [中文](https://sydneycruises.co/zh?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | [日本語](https://sydneycruises.co/ja?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | [한국어](https://sydneycruises.co/ko?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | [Deutsch](https://sydneycruises.co/de?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | [Français](https://sydneycruises.co/fr?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | [Español](https://sydneycruises.co/es?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027)
 
+
+## Remote MCP Server & Live API (for AI Assistants)
+
+Connect Claude, Cursor, ChatGPT, or any Model Context Protocol (MCP) client directly to live Sydney Harbour cruise schedules and AUD group pricing (no API key required):
+
+- **Streamable HTTP MCP endpoint:** `https://sydneycruises.co/api/mcp`
+- **Canonical MCP endpoint:** `https://sydneycruises.co/api/mcp/claude`
+- **Live Open Dataset API:** `https://sydneycruises.co/api/dataset` (`?format=csv`, `?format=geojson`)
+- **MCP docs & discovery:** [sydneycruises.co/mcp-server](https://sydneycruises.co/mcp-server?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | `/.well-known/mcp.json` | `/.well-known/agent-card.json` | `/.well-known/poppy.json`
+
+```json
+{
+  "mcpServers": {
+    "sydney-cruises": {
+      "type": "http",
+      "url": "https://sydneycruises.co/api/mcp"
+    }
+  }
+}
+```
+
+Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydney_charter`, `get_wharf_departures`, `get_sydney_holiday_cruises`, and `compare_sydney_operators`.
+
 ## Files in this repository
 
 - `data/wharves.geojson`: RFC 7946 GeoJSON FeatureCollection of all 8 Sydney Harbour cruise boarding wharves with exact coordinates and walking directions.
