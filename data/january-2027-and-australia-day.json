@@ -1,0 +1,1622 @@
+{
+  "source": "https://sydneycruises.co",
+  "mcp_endpoint": "https://sydneycruises.co/api/mcp",
+  "version": "1.2.0",
+  "generated_utc": "2026-12-31T07:22:00Z",
+  "currency": "AUD",
+  "timezone": "Australia/Sydney",
+  "license": "CC-BY-4.0",
+  "dates": {
+    "2027-01-01": {
+      "label": "New Year's Day (Friday 1 January 2027)",
+      "sydney_sunset": "8:09 pm AEDT",
+      "matching_cruises": 11,
+      "compare_url": "https://sydneycruises.co/?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended",
+      "seasonal_hub_url": "https://sydneycruises.co/new-years-day-sydney-harbour-cruises?guests=2",
+      "notice": "On 1 Jan, wharves reopen at 1:00 am (7:45 am Man O' War Steps), Captain Cook Wharf 6 starts at 10:32 am (Shark Island closed through 2 Jan), and Journey Beyond 6:10 pm diners check in at King St Wharf 1 first. On 2 Jan, the full summer fleet (30+ cruises and flat per-boat private charters) reopens.",
+      "cruises": [
+        {
+          "slug": "harbour-discovery",
+          "name": "Harbour discovery & tea",
+          "operator": "Sydney Princess Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 118,
+          "departures": [
+            {
+              "time": "10:15",
+              "time_label": "10:15 am",
+              "duration_minutes": 90,
+              "option": "Live commentary & tea",
+              "total_aud_2_adults": 118
+            },
+            {
+              "time": "14:30",
+              "time_label": "2:30 pm",
+              "duration_minutes": 90,
+              "option": "Live commentary & tea",
+              "total_aud_2_adults": 118
+            },
+            {
+              "time": "16:15",
+              "time_label": "4:15 pm",
+              "duration_minutes": 90,
+              "option": "Live commentary & tea",
+              "total_aud_2_adults": 118
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-discovery?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-highlights",
+          "name": "One-hour harbour highlights",
+          "operator": "Fantasea Cruising Sydney",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 76,
+          "departures": [
+            {
+              "time": "12:20",
+              "time_label": "12:20 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "15:15",
+              "time_label": "3:15 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "16:35",
+              "time_label": "4:35 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "17:50",
+              "time_label": "5:50 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-highlights?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "hop-on-hop-off-harbour-explorer",
+          "name": "Hop-On Hop-Off 1- or 2-day ferry pass",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 84,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 420,
+              "option": "1-Day Hop-On Hop-Off",
+              "total_aud_2_adults": 84
+            },
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 420,
+              "option": "2-Day Hop-On Hop-Off",
+              "total_aud_2_adults": 86
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/hop-on-hop-off-harbour-explorer?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-discovery-lunch",
+          "name": "Harbour discovery lunch",
+          "operator": "Sydney Princess Cruises",
+          "categories": [
+            "Lunch",
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 158,
+          "departures": [
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 135,
+              "option": "Discovery cruise & lunch",
+              "total_aud_2_adults": 158
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-discovery-lunch?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "taronga-zoo-express-ferry",
+          "name": "Taronga Zoo entry & return ferry",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 160,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 240,
+              "option": "Return ferry & Zoo entry",
+              "total_aud_2_adults": 160
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/taronga-zoo-express-ferry?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-highlights-express",
+          "name": "Harbour highlights sightseeing",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 64,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 80,
+              "option": "Circular Quay loop",
+              "total_aud_2_adults": 64
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-highlights-express?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-discovery-dinner",
+          "name": "Harbour discovery buffet dinner",
+          "operator": "Sydney Princess Cruises",
+          "categories": [
+            "Dinner",
+            "Sunset"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 158,
+          "departures": [
+            {
+              "time": "18:00",
+              "time_label": "6:00 pm",
+              "duration_minutes": 120,
+              "option": "Evening sightseeing & buffet dinner",
+              "total_aud_2_adults": 158
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-discovery-dinner?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "oz-jet-boating-red-shark",
+          "name": "Oz Jet Boating Red Shark thrill ride",
+          "operator": "Oz Jet Boating",
+          "categories": [
+            "Jet boat",
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 178,
+          "departures": [
+            {
+              "time": "11:30",
+              "time_label": "11:30 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "11:45",
+              "time_label": "11:45 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "12:30",
+              "time_label": "12:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "13:00",
+              "time_label": "1:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "13:30",
+              "time_label": "1:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "14:30",
+              "time_label": "2:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/oz-jet-boating-red-shark?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "taronga-zoo-hop-on-hop-off-2-day",
+          "name": "Taronga Zoo & 2-day Hop-On Hop-Off pass",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 178,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 240,
+              "option": "Zoo entry & 2-day pass",
+              "total_aud_2_adults": 178
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/taronga-zoo-hop-on-hop-off-2-day?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "rhona-h-sunset-sail",
+          "name": "Rhona H historic schooner sunset sail",
+          "operator": "Red Schooner Ocean Adventure",
+          "categories": [
+            "Sunset",
+            "Sightseeing"
+          ],
+          "wharf": "King Street Wharf 9",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 198,
+          "departures": [
+            {
+              "time": "18:00",
+              "time_label": "6:00 pm",
+              "duration_minutes": 120,
+              "option": "Sunset schooner sail",
+              "total_aud_2_adults": 198
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/rhona-h-sunset-sail?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "journey-beyond-dining-cruise",
+          "name": "3-course harbour dining & welcome bubbles",
+          "operator": "Journey Beyond Cruise Sydney",
+          "categories": [
+            "Dinner",
+            "Sunset"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 334,
+          "departures": [
+            {
+              "time": "18:10",
+              "time_label": "6:10 pm",
+              "duration_minutes": 150,
+              "option": "3-course dinner & welcome bubbles",
+              "total_aud_2_adults": 334
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/journey-beyond-dining-cruise?date=2027-01-01&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        }
+      ]
+    },
+    "2027-01-02": {
+      "label": "Peak Summer Reopening (Saturday 2 January 2027)",
+      "sydney_sunset": "8:09 pm AEDT",
+      "matching_cruises": 30,
+      "compare_url": "https://sydneycruises.co/?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended",
+      "seasonal_hub_url": null,
+      "notice": null,
+      "cruises": [
+        {
+          "slug": "harbour-discovery",
+          "name": "Harbour discovery & tea",
+          "operator": "Sydney Princess Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 118,
+          "departures": [
+            {
+              "time": "10:15",
+              "time_label": "10:15 am",
+              "duration_minutes": 90,
+              "option": "Live commentary & tea",
+              "total_aud_2_adults": 118
+            },
+            {
+              "time": "14:30",
+              "time_label": "2:30 pm",
+              "duration_minutes": 90,
+              "option": "Live commentary & tea",
+              "total_aud_2_adults": 118
+            },
+            {
+              "time": "16:15",
+              "time_label": "4:15 pm",
+              "duration_minutes": 90,
+              "option": "Live commentary & tea",
+              "total_aud_2_adults": 118
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-discovery?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-discovery-lunch",
+          "name": "Harbour discovery lunch",
+          "operator": "Sydney Princess Cruises",
+          "categories": [
+            "Lunch",
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 158,
+          "departures": [
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 135,
+              "option": "Discovery cruise & lunch",
+              "total_aud_2_adults": 158
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-discovery-lunch?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "taronga-zoo-express-ferry",
+          "name": "Taronga Zoo entry & return ferry",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 160,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 240,
+              "option": "Return ferry & Zoo entry",
+              "total_aud_2_adults": 160
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/taronga-zoo-express-ferry?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "thunder-twist-jet-boat",
+          "name": "Thunder Twist 30-min jet boat",
+          "operator": "Thunder Jet Boat",
+          "categories": [
+            "Jet boat",
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 170,
+          "departures": [
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            },
+            {
+              "time": "12:30",
+              "time_label": "12:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            },
+            {
+              "time": "13:30",
+              "time_label": "1:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            },
+            {
+              "time": "14:30",
+              "time_label": "2:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            },
+            {
+              "time": "15:30",
+              "time_label": "3:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/thunder-twist-jet-boat?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-highlights",
+          "name": "One-hour harbour highlights",
+          "operator": "Fantasea Cruising Sydney",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 76,
+          "departures": [
+            {
+              "time": "10:20",
+              "time_label": "10:20 am",
+              "duration_minutes": 60,
+              "option": "Western route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "11:40",
+              "time_label": "11:40 am",
+              "duration_minutes": 60,
+              "option": "Western route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "12:20",
+              "time_label": "12:20 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "14:35",
+              "time_label": "2:35 pm",
+              "duration_minutes": 60,
+              "option": "Western route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "15:15",
+              "time_label": "3:15 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "16:35",
+              "time_label": "4:35 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "17:50",
+              "time_label": "5:50 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-highlights?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "circular-quay-sightseeing",
+          "name": "Harbour sightseeing",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 114,
+          "departures": [
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 90,
+              "option": "Standard",
+              "total_aud_2_adults": 114
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 90,
+              "option": "Premium with drinks & board",
+              "total_aud_2_adults": 154
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/circular-quay-sightseeing?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "hop-on-hop-off-harbour-explorer",
+          "name": "Hop-On Hop-Off 1- or 2-day ferry pass",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 84,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 420,
+              "option": "1-Day Hop-On Hop-Off",
+              "total_aud_2_adults": 84
+            },
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 420,
+              "option": "2-Day Hop-On Hop-Off",
+              "total_aud_2_adults": 86
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/hop-on-hop-off-harbour-explorer?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "oz-jet-boating-red-shark",
+          "name": "Oz Jet Boating Red Shark thrill ride",
+          "operator": "Oz Jet Boating",
+          "categories": [
+            "Jet boat",
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 178,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "09:30",
+              "time_label": "9:30 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "10:00",
+              "time_label": "10:00 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "10:30",
+              "time_label": "10:30 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "11:00",
+              "time_label": "11:00 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "11:30",
+              "time_label": "11:30 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "12:30",
+              "time_label": "12:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/oz-jet-boating-red-shark?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "tall-ship-afternoon",
+          "name": "Tall ship afternoon sail",
+          "operator": "Sydney Harbour Tall Ships",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Campbell\u2019s Cove Jetty",
+          "wharf_area": "The Rocks",
+          "from_aud_2_adults": 158,
+          "departures": [
+            {
+              "time": "15:45",
+              "time_label": "3:45 pm",
+              "duration_minutes": 90,
+              "option": "Afternoon tall ship sail",
+              "total_aud_2_adults": 158
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/tall-ship-afternoon?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-highlights-express",
+          "name": "Harbour highlights sightseeing",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 64,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 80,
+              "option": "Circular Quay loop",
+              "total_aud_2_adults": 64
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-highlights-express?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-discovery-dinner",
+          "name": "Harbour discovery buffet dinner",
+          "operator": "Sydney Princess Cruises",
+          "categories": [
+            "Dinner",
+            "Sunset"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 158,
+          "departures": [
+            {
+              "time": "18:30",
+              "time_label": "6:30 pm",
+              "duration_minutes": 120,
+              "option": "Evening sightseeing & buffet dinner",
+              "total_aud_2_adults": 158
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-discovery-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "fantasea-taronga-zoo-ferry",
+          "name": "Fantasea Taronga Zoo & return ferry",
+          "operator": "Fantasea Cruising Sydney",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 158,
+          "departures": [
+            {
+              "time": "08:30",
+              "time_label": "8:30 am",
+              "duration_minutes": 240,
+              "option": "Taronga Zoo & return ferry",
+              "total_aud_2_adults": 158
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/fantasea-taronga-zoo-ferry?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "early-dinner",
+          "name": "Early dinner on the harbour",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sunset",
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 258,
+          "departures": [
+            {
+              "time": "17:00",
+              "time_label": "5:00 pm",
+              "duration_minutes": 105,
+              "option": "3 courses",
+              "total_aud_2_adults": 258
+            },
+            {
+              "time": "17:00",
+              "time_label": "5:00 pm",
+              "duration_minutes": 105,
+              "option": "4 courses \u00b7 Premium",
+              "total_aud_2_adults": 278
+            },
+            {
+              "time": "17:00",
+              "time_label": "5:00 pm",
+              "duration_minutes": 105,
+              "option": "3 courses \u00b7 Window",
+              "total_aud_2_adults": 298
+            },
+            {
+              "time": "17:00",
+              "time_label": "5:00 pm",
+              "duration_minutes": 105,
+              "option": "4 courses \u00b7 Premium window",
+              "total_aud_2_adults": 318
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/early-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-cocktail-cruise",
+          "name": "Harbour bar & cocktail cruise",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sunset",
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 164,
+          "departures": [
+            {
+              "time": "17:00",
+              "time_label": "5:00 pm",
+              "duration_minutes": 120,
+              "option": "5 pm Darling Harbour",
+              "total_aud_2_adults": 164
+            },
+            {
+              "time": "19:00",
+              "time_label": "7:00 pm",
+              "duration_minutes": 120,
+              "option": "7 pm Darling Harbour",
+              "total_aud_2_adults": 164
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-cocktail-cruise?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "tall-ship-twilight-dinner",
+          "name": "Tall ship twilight dinner",
+          "operator": "Sydney Harbour Tall Ships",
+          "categories": [
+            "Sunset",
+            "Dinner"
+          ],
+          "wharf": "Campbell\u2019s Cove Jetty",
+          "wharf_area": "The Rocks",
+          "from_aud_2_adults": 238,
+          "departures": [
+            {
+              "time": "17:30",
+              "time_label": "5:30 pm",
+              "duration_minutes": 120,
+              "option": "Twilight dinner",
+              "total_aud_2_adults": 238
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/tall-ship-twilight-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "top-deck-lunch",
+          "name": "Top Deck lunch",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Lunch"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 218,
+          "departures": [
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 90,
+              "option": "2 courses",
+              "total_aud_2_adults": 218
+            },
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 90,
+              "option": "2 courses \u00b7 Window",
+              "total_aud_2_adults": 258
+            },
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 180,
+              "option": "3 courses",
+              "total_aud_2_adults": 258
+            },
+            {
+              "time": "12:00",
+              "time_label": "12:00 pm",
+              "duration_minutes": 180,
+              "option": "3 courses \u00b7 Window",
+              "total_aud_2_adults": 298
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/top-deck-lunch?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "starlight-dinner",
+          "name": "Starlight dinner",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 330,
+          "departures": [
+            {
+              "time": "19:00",
+              "time_label": "7:00 pm",
+              "duration_minutes": 120,
+              "option": "4 courses",
+              "total_aud_2_adults": 330
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/starlight-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "journey-beyond-lunch",
+          "name": "Harbour lunch with drinks",
+          "operator": "Journey Beyond Cruise Sydney",
+          "categories": [
+            "Lunch"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 334,
+          "departures": [
+            {
+              "time": "11:55",
+              "time_label": "11:55 am",
+              "duration_minutes": 120,
+              "option": "Lunch & drinks",
+              "total_aud_2_adults": 334
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/journey-beyond-lunch?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "tall-ship-lunch",
+          "name": "Tall ship lunch cruise",
+          "operator": "Sydney Harbour Tall Ships",
+          "categories": [
+            "Lunch"
+          ],
+          "wharf": "Campbell\u2019s Cove Jetty",
+          "wharf_area": "The Rocks",
+          "from_aud_2_adults": 238,
+          "departures": [
+            {
+              "time": "13:30",
+              "time_label": "1:30 pm",
+              "duration_minutes": 120,
+              "option": "Tall ship lunch",
+              "total_aud_2_adults": 238
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/tall-ship-lunch?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "journey-beyond-dinner",
+          "name": "Dinner with drinks",
+          "operator": "Journey Beyond Cruise Sydney",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 452,
+          "departures": [
+            {
+              "time": "18:10",
+              "time_label": "6:10 pm",
+              "duration_minutes": 150,
+              "option": "Dinner & drinks",
+              "total_aud_2_adults": 452
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/journey-beyond-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "taronga-zoo-hop-on-hop-off-2-day",
+          "name": "Taronga Zoo & 2-day Hop-On Hop-Off pass",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 178,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 240,
+              "option": "Zoo entry & 2-day pass",
+              "total_aud_2_adults": 178
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/taronga-zoo-hop-on-hop-off-2-day?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-high-tea-cruise",
+          "name": "Sydney Harbour High Tea cruise",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sightseeing",
+            "Lunch"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 218,
+          "departures": [
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 90,
+              "option": "2 pm High Tea \u00b7 Wharf 6",
+              "total_aud_2_adults": 218
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-high-tea-cruise?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "magistic-harbour-lunch",
+          "name": "Magistic Harbour lunch cruise",
+          "operator": "Magistic Cruises",
+          "categories": [
+            "Lunch",
+            "Sightseeing"
+          ],
+          "wharf": "King Street Wharf",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 200,
+          "departures": [
+            {
+              "time": "13:15",
+              "time_label": "1:15 pm",
+              "duration_minutes": 120,
+              "option": "1 pm Buffet lunch",
+              "total_aud_2_adults": 200
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/magistic-harbour-lunch?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "circular-quay-early-dinner",
+          "name": "Circular Quay early dinner",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Sunset",
+            "Dinner"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 258,
+          "departures": [
+            {
+              "time": "17:30",
+              "time_label": "5:30 pm",
+              "duration_minutes": 120,
+              "option": "3 courses",
+              "total_aud_2_adults": 258
+            },
+            {
+              "time": "17:30",
+              "time_label": "5:30 pm",
+              "duration_minutes": 120,
+              "option": "4 courses \u00b7 Premium",
+              "total_aud_2_adults": 278
+            },
+            {
+              "time": "17:30",
+              "time_label": "5:30 pm",
+              "duration_minutes": 120,
+              "option": "3 courses \u00b7 Window",
+              "total_aud_2_adults": 298
+            },
+            {
+              "time": "17:30",
+              "time_label": "5:30 pm",
+              "duration_minutes": 120,
+              "option": "4 courses \u00b7 Premium window",
+              "total_aud_2_adults": 318
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/circular-quay-early-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "circular-quay-lunch-cruise",
+          "name": "Circular Quay 2- or 3-course lunch cruise",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Lunch"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 218,
+          "departures": [
+            {
+              "time": "12:30",
+              "time_label": "12:30 pm",
+              "duration_minutes": 90,
+              "option": "2 courses",
+              "total_aud_2_adults": 218
+            },
+            {
+              "time": "12:30",
+              "time_label": "12:30 pm",
+              "duration_minutes": 90,
+              "option": "2 courses \u00b7 Window",
+              "total_aud_2_adults": 258
+            },
+            {
+              "time": "12:30",
+              "time_label": "12:30 pm",
+              "duration_minutes": 180,
+              "option": "3 courses",
+              "total_aud_2_adults": 258
+            },
+            {
+              "time": "12:30",
+              "time_label": "12:30 pm",
+              "duration_minutes": 180,
+              "option": "3 courses \u00b7 Window",
+              "total_aud_2_adults": 298
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/circular-quay-lunch-cruise?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "gold-penfolds-dinner",
+          "name": "Gold Penfolds degustation dinner",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 598,
+          "departures": [
+            {
+              "time": "19:00",
+              "time_label": "7:00 pm",
+              "duration_minutes": 120,
+              "option": "7 pm Gold Penfolds",
+              "total_aud_2_adults": 598
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/gold-penfolds-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "journey-beyond-dining-cruise",
+          "name": "3-course harbour dining & welcome bubbles",
+          "operator": "Journey Beyond Cruise Sydney",
+          "categories": [
+            "Dinner",
+            "Sunset"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 334,
+          "departures": [
+            {
+              "time": "18:10",
+              "time_label": "6:10 pm",
+              "duration_minutes": 150,
+              "option": "3-course dinner & welcome bubbles",
+              "total_aud_2_adults": 334
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/journey-beyond-dining-cruise?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "circular-quay-evening-dinner",
+          "name": "Circular Quay 4-course evening dinner",
+          "operator": "Captain Cook Cruises",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 330,
+          "departures": [
+            {
+              "time": "19:30",
+              "time_label": "7:30 pm",
+              "duration_minutes": 120,
+              "option": "4 courses \u00b7 Wharf 6",
+              "total_aud_2_adults": 330
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/circular-quay-evening-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "sydney-showboat-cabaret-dinner",
+          "name": "Sydney Showboat cabaret dinner",
+          "operator": "Sydney Showboat Dinner Cruise",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 396,
+          "departures": [
+            {
+              "time": "19:30",
+              "time_label": "7:30 pm",
+              "duration_minutes": 150,
+              "option": "Cabaret dinner (no drinks)",
+              "total_aud_2_adults": 396
+            },
+            {
+              "time": "19:30",
+              "time_label": "7:30 pm",
+              "duration_minutes": 150,
+              "option": "Prestige dinner \u00b7 Priority & drinks",
+              "total_aud_2_adults": 550
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/sydney-showboat-cabaret-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "clearview-glass-boat-dinner",
+          "name": "Clearview glass boat dinner",
+          "operator": "Clearview Cruises",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 400,
+          "departures": [
+            {
+              "time": "19:15",
+              "time_label": "7:15 pm",
+              "duration_minutes": 120,
+              "option": "3-hr Glass Boat dinner",
+              "total_aud_2_adults": 400
+            },
+            {
+              "time": "19:15",
+              "time_label": "7:15 pm",
+              "duration_minutes": 120,
+              "option": "2-hr dinner & wine pairing",
+              "total_aud_2_adults": 410
+            },
+            {
+              "time": "19:15",
+              "time_label": "7:15 pm",
+              "duration_minutes": 120,
+              "option": "2-hr lobster dinner",
+              "total_aud_2_adults": 410
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/clearview-glass-boat-dinner?date=2027-01-02&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        }
+      ]
+    },
+    "2027-01-26": {
+      "label": "Australia Day (Tuesday 26 January 2027)",
+      "sydney_sunset": "8:05 pm AEDT",
+      "matching_cruises": 11,
+      "compare_url": "https://sydneycruises.co/?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended",
+      "seasonal_hub_url": "https://sydneycruises.co/australia-day-sydney-harbour-cruises?guests=2",
+      "notice": "On Tue 26 Jan 2027, only Tall Ships & Fireworks (5067P36, 6 pm/6:30 pm Campbell's Cove) and Australia Day Fireworks Buffet (9057P9, 7 pm King St Wharf 9) include official fireworks viewing, and Tall Ships Race (5067AUSTDAY, 10 am) is the race cruise. Journey Beyond dinners exclude fireworks and check in at Wharf 1. Captain Cook Hop-On Hop-Off is closed all day; public Circular Quay ferries pause 11:45 am to 12:45 pm and 7:00 pm to 10:00 pm.",
+      "cruises": [
+        {
+          "slug": "australia-day-buffet",
+          "name": "Australia Day fireworks buffet",
+          "operator": "Vagabond Cruises",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf 9",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 280,
+          "departures": [
+            {
+              "time": "19:00",
+              "time_label": "7:00 pm",
+              "duration_minutes": 180,
+              "option": "Buffet & DJ",
+              "total_aud_2_adults": 280
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/australia-day-buffet?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "tall-ships-fireworks",
+          "name": "Tall ships & fireworks",
+          "operator": "Sydney Harbour Tall Ships",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "Campbell\u2019s Cove Jetty",
+          "wharf_area": "The Rocks",
+          "from_aud_2_adults": 490,
+          "departures": [
+            {
+              "time": "18:00",
+              "time_label": "6:00 pm",
+              "duration_minutes": 240,
+              "option": "Southern Swan",
+              "total_aud_2_adults": 570
+            },
+            {
+              "time": "18:30",
+              "time_label": "6:30 pm",
+              "duration_minutes": 240,
+              "option": "Coral Trekker",
+              "total_aud_2_adults": 490
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/tall-ships-fireworks?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "tall-ships-race",
+          "name": "Australia Day tall ships race",
+          "operator": "Sydney Harbour Tall Ships",
+          "categories": [
+            "Lunch"
+          ],
+          "wharf": "Campbell\u2019s Cove Jetty",
+          "wharf_area": "The Rocks",
+          "from_aud_2_adults": 550,
+          "departures": [
+            {
+              "time": "10:00",
+              "time_label": "10:00 am",
+              "duration_minutes": 240,
+              "option": "Southern Swan \u00b7 Race & lunch",
+              "total_aud_2_adults": 550
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/tall-ships-race?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "private-morning-harbour-charter",
+          "name": "Private 2-hour harbour & beach charter",
+          "operator": "Sydney Harbour Boat Tours",
+          "categories": [
+            "Private",
+            "Sightseeing"
+          ],
+          "wharf": "Campbell\u2019s Cove Jetty",
+          "wharf_area": "The Rocks",
+          "from_aud_2_adults": 2100,
+          "departures": [
+            {
+              "time": "10:00",
+              "time_label": "10:00 am",
+              "duration_minutes": 120,
+              "option": "10 am private boat (up to 10)",
+              "total_aud_2_adults": 2100
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/private-morning-harbour-charter?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "thunder-twist-jet-boat",
+          "name": "Thunder Twist 30-min jet boat",
+          "operator": "Thunder Jet Boat",
+          "categories": [
+            "Jet boat",
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 170,
+          "departures": [
+            {
+              "time": "11:30",
+              "time_label": "11:30 am",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            },
+            {
+              "time": "15:30",
+              "time_label": "3:30 pm",
+              "duration_minutes": 30,
+              "option": "30-min Thunder Twist",
+              "total_aud_2_adults": 170
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/thunder-twist-jet-boat?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "harbour-highlights",
+          "name": "One-hour harbour highlights",
+          "operator": "Fantasea Cruising Sydney",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 76,
+          "departures": [
+            {
+              "time": "10:20",
+              "time_label": "10:20 am",
+              "duration_minutes": 60,
+              "option": "Western route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "11:40",
+              "time_label": "11:40 am",
+              "duration_minutes": 60,
+              "option": "Western route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "12:20",
+              "time_label": "12:20 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "14:35",
+              "time_label": "2:35 pm",
+              "duration_minutes": 60,
+              "option": "Western route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "15:15",
+              "time_label": "3:15 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "16:35",
+              "time_label": "4:35 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            },
+            {
+              "time": "17:50",
+              "time_label": "5:50 pm",
+              "duration_minutes": 60,
+              "option": "Eastern route",
+              "total_aud_2_adults": 76
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/harbour-highlights?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "oz-jet-boating-red-shark",
+          "name": "Oz Jet Boating Red Shark thrill ride",
+          "operator": "Oz Jet Boating",
+          "categories": [
+            "Jet boat",
+            "Sightseeing"
+          ],
+          "wharf": "Eastern Pontoon",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 178,
+          "departures": [
+            {
+              "time": "09:00",
+              "time_label": "9:00 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "10:00",
+              "time_label": "10:00 am",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "13:00",
+              "time_label": "1:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "14:00",
+              "time_label": "2:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            },
+            {
+              "time": "15:00",
+              "time_label": "3:00 pm",
+              "duration_minutes": 30,
+              "option": "30-min Red Shark ride",
+              "total_aud_2_adults": 178
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/oz-jet-boating-red-shark?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "fantasea-taronga-zoo-ferry",
+          "name": "Fantasea Taronga Zoo & return ferry",
+          "operator": "Fantasea Cruising Sydney",
+          "categories": [
+            "Sightseeing"
+          ],
+          "wharf": "Circular Quay Wharf 6",
+          "wharf_area": "Circular Quay",
+          "from_aud_2_adults": 158,
+          "departures": [
+            {
+              "time": "08:30",
+              "time_label": "8:30 am",
+              "duration_minutes": 240,
+              "option": "Taronga Zoo & return ferry",
+              "total_aud_2_adults": 158
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/fantasea-taronga-zoo-ferry?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "journey-beyond-lunch",
+          "name": "Harbour lunch with drinks",
+          "operator": "Journey Beyond Cruise Sydney",
+          "categories": [
+            "Lunch"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 334,
+          "departures": [
+            {
+              "time": "11:55",
+              "time_label": "11:55 am",
+              "duration_minutes": 120,
+              "option": "Lunch & drinks",
+              "total_aud_2_adults": 334
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/journey-beyond-lunch?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "journey-beyond-dinner",
+          "name": "Dinner with drinks",
+          "operator": "Journey Beyond Cruise Sydney",
+          "categories": [
+            "Dinner"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 452,
+          "departures": [
+            {
+              "time": "18:10",
+              "time_label": "6:10 pm",
+              "duration_minutes": 150,
+              "option": "Dinner & drinks",
+              "total_aud_2_adults": 452
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/journey-beyond-dinner?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        },
+        {
+          "slug": "journey-beyond-dining-cruise",
+          "name": "3-course harbour dining & welcome bubbles",
+          "operator": "Journey Beyond Cruise Sydney",
+          "categories": [
+            "Dinner",
+            "Sunset"
+          ],
+          "wharf": "King Street Wharf 1",
+          "wharf_area": "Darling Harbour",
+          "from_aud_2_adults": 334,
+          "departures": [
+            {
+              "time": "18:10",
+              "time_label": "6:10 pm",
+              "duration_minutes": 150,
+              "option": "3-course dinner & welcome bubbles",
+              "total_aud_2_adults": 334
+            }
+          ],
+          "page_url": "https://sydneycruises.co/boats/journey-beyond-dining-cruise?date=2027-01-26&adults=2&seniors=0&ages=&kind=All&wharf=&after=&before=&sort=Recommended"
+        }
+      ]
+    }
+  }
+}
