@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sydney-cruises": {
+      "url": "https://sydneycruises.co/api/mcp?source=cursor"
+    }
+  }
+}
