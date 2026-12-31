@@ -99,6 +99,8 @@ One sailing has conflicting meeting points and is excluded from wharf counts. Th
 
 ## All 53 verified Sydney Harbour cruises (AUD)
 
+The `max_travelers` field is the group limit for the listed two-adult or whole-boat fare. Limits can vary by departure. A scheduled fare does not confirm seats.
+
 | Cruise | Operator | Wharf | 2 Adults / Per Boat | Family of 4 (6 & 10) | Rating |
 |---|---|---|---:|---:|---|
 | [Harbour highlights sightseeing](https://sydneycruises.co/boats/harbour-highlights-express?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$64 | A$116 | 3.6 (100) |
@@ -153,7 +155,7 @@ One sailing has conflicting meeting points and is excluded from wharf counts. Th
 | [Luxury sailing yacht & lunch](https://sydneycruises.co/boats/luxury-sailing-yacht-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Harbour Days Sailing Experience | King Street Wharf | A$720 | A$1260 | 4.9 (190) |
 | [Private 90-min twilight champagne charter](https://sydneycruises.co/boats/private-twilight-champagne-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Boat Tours | Campbell’s Cove Jetty | A$1480 (per boat, up to 10) | A$1480 (same boat) | 5 (16) |
 | [Private 2-hour harbour & beach charter](https://sydneycruises.co/boats/private-morning-harbour-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Boat Tours | Campbell’s Cove Jetty | A$1680 (per boat, up to 10) | A$1680 (same boat) | 4.9 (112) |
-| [Private luxury yacht charter](https://sydneycruises.co/boats/private-luxury-yacht-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sensational Sydney Cruises | Commissioners Steps (MCA) | A$3250 (per boat, up to 15) | A$3250 (same boat) | 4.9 (77) |
+| [Private luxury yacht charter](https://sydneycruises.co/boats/private-luxury-yacht-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sensational Sydney Cruises | Commissioners Steps (MCA) | A$3250 (per boat, up to 14) | A$3250 (same boat) | 4.9 (77) |
 
 ## License
 
