@@ -19,7 +19,7 @@
         "short_name": "Campbell’s Cove",
         "area": "The Rocks",
         "walking_directions": "Follow the waterfront past the Overseas Passenger Terminal towards the Park Hyatt. Look for the tall ships at Campbell’s Cove.",
-        "cruise_count": 9,
+        "cruise_count": 8,
         "guide_url": "https://sydneycruises.co/campbells-cove"
       }
     },
@@ -76,7 +76,7 @@
         "short_name": "Wharf 6",
         "area": "Circular Quay",
         "walking_directions": "From Circular Quay station, face the water and turn left towards The Rocks. Check in at the Wharf 6 ticket office.",
-        "cruise_count": 14,
+        "cruise_count": 13,
         "guide_url": "https://sydneycruises.co/circular-quay-wharf-6"
       }
     },
@@ -152,8 +152,46 @@
         "short_name": "King St",
         "area": "Darling Harbour",
         "walking_directions": "Head to the King Street waterfront at Darling Harbour. The pin marks the precinct. Follow the wharf number on your boarding pass.",
-        "cruise_count": 10,
+        "cruise_count": 8,
         "guide_url": "https://sydneycruises.co/king-street-wharf"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.20165,
+          -33.87265
+        ]
+      },
+      "properties": {
+        "id": "cockle",
+        "name": "Cockle Bay Marina",
+        "short_name": "Cockle Bay",
+        "area": "Darling Harbour",
+        "walking_directions": "Walk south along Darling Harbour past SEA LIFE Sydney Aquarium and under Pyrmont Bridge to Cockle Bay Wharf. Check in directly in front of Nick’s Seafood Restaurant.",
+        "cruise_count": 2,
+        "guide_url": "https://sydneycruises.co/cockle-bay-marina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.2098,
+          -33.85985
+        ]
+      },
+      "properties": {
+        "id": "mca",
+        "name": "Commissioners Steps (MCA)",
+        "short_name": "MCA Steps",
+        "area": "Circular Quay West",
+        "walking_directions": "Walk west from Circular Quay past Wharf 6 along the waterfront promenade directly in front of the Museum of Contemporary Art Australia (MCA). This is separate from the Wharf 6 ticket office.",
+        "cruise_count": 1,
+        "guide_url": "https://sydneycruises.co/commissioners-steps-mca"
       }
     },
     {

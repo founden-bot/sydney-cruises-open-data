@@ -1,0 +1,34 @@
+{
+  "timezone": "Australia/Sydney",
+  "checked_at": "2026-12-31T13:10:56.791Z",
+  "calendar_through": "2027-06-30",
+  "source": "https://www.darlingharbour.com/whats-on/campaigns/fireworks",
+  "viewing": "Free from shore at Cockle Bay. Weather and programme changes can affect the display.",
+  "displays": [
+    {
+      "date": "2027-02-06",
+      "site": "Cockle Bay",
+      "time": "21:00"
+    },
+    {
+      "date": "2027-02-20",
+      "site": "Cockle Bay",
+      "time": "21:00"
+    },
+    {
+      "date": "2027-03-06",
+      "site": "Cockle Bay",
+      "time": "21:00"
+    },
+    {
+      "date": "2027-04-03",
+      "site": "Cockle Bay",
+      "time": "21:00"
+    },
+    {
+      "date": "2027-05-01",
+      "site": "Cockle Bay",
+      "time": "20:30"
+    }
+  ]
+}

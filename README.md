@@ -2,7 +2,7 @@
 
 Structured, machine-readable dataset of **53 verified Sydney Harbour cruises and private boat charters** and **11 boarding wharves** across Circular Quay, The Rocks, Darling Harbour, and Rose Bay, maintained by [Sydney Cruises (sydneycruises.co)](https://sydneycruises.co/?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027).
 
-All fares are calculated in **Australian dollars (AUD)** for real group sizes (2 adults, family of 4 with children aged 6 and 10, or flat per-boat private charters up to 9 to 14 guests), with times in **Australia/Sydney** local time.
+All fares are calculated in **Australian dollars (AUD)** for real group sizes (2 adults, family of 4 with children aged 6 and 10, or flat rates per private boat), with times in **Australia/Sydney** local time.
 
 ## Quick links (live interactive tools)
 
@@ -28,7 +28,12 @@ All fares are calculated in **Australian dollars (AUD)** for real group sizes (2
 All live January 2027 and Australia Day comparison hubs are live on [sydneycruises.co](https://sydneycruises.co/?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday) and in [`data/january-2027-and-australia-day.json`](data/january-2027-and-australia-day.json):
 
 - **New Year's Day (1 Jan) & Sat 2 Jan Recovery Cruises:** [sydneycruises.co/new-years-day-sydney-harbour-cruises](https://sydneycruises.co/new-years-day-sydney-harbour-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday) (11 live cruises on 1 Jan from A$64 for 2 adults; 30 cruises + flat per-boat private charters reopen Sat 2 Jan; wharves reopen 1:00 am / Man O' War Steps 7:45 am; Captain Cook Wharf 6 starts 10:32 am).
-- **Australia Day 2027 (Tue 26 Jan) Fireworks, Tall Ships Race & Wharf Rules:** [sydneycruises.co/australia-day-sydney-harbour-cruises](https://sydneycruises.co/australia-day-sydney-harbour-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday) (11 live cruises; only Vagabond Australia Day Fireworks Buffet 7:00 pm King St Wharf 9 from A$280 for 2 and Tall Ships & Fireworks 6:00 pm / 6:30 pm Campbell's Cove from A$490 for 2 include official fireworks viewing; Tall Ships Race 10:00 am from A$550 for 2; public Circular Quay ferries pause 11:45 am to 12:45 pm and 7:00 pm to 10:00 pm).
+- **Australia Day 2027 (Tue 26 Jan) Fireworks, Tall Ships Race & Wharf Rules:** [sydneycruises.co/australia-day-sydney-harbour-cruises](https://sydneycruises.co/australia-day-sydney-harbour-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday)
+
+For 26 January, Vagabond plans to depart King Street Wharf 9 at 7 pm (A$280 for two adults). Southern Swan is scheduled for 6 pm (A$570 for two adults). Sydney Harbour Tall Ships lists Walsh Bay. Viator lists Campbell’s Cove. Confirm the meeting point with the operator before booking. Both plan to watch the Australia Day fireworks around Circular Quay. Harbour controls and weather can affect the view. Both Viator tickets are non-refundable if you cancel.
+
+Darling Harbour lists no regular January fireworks. Free displays at Cockle Bay are scheduled for 9 pm on 6 and 20 February, 6 March and 3 April, then 8:30 pm on 1 May 2027. Check the Darling Harbour calendar for changes. A regular dinner cruise does not promise a view. [Download the five show dates](data/cockle-bay-2027.json).
+
 - **Sydney Harbour Dinner & Sunset Cruises (Exact Dusk Overlap):** [sydneycruises.co/sydney-harbour-dinner-sunset-cruises](https://sydneycruises.co/sydney-harbour-dinner-sunset-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday) & [Lunch vs Sunset Dinner True All-In Cost](https://sydneycruises.co/sydney-harbour-lunch-dinner-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday) (January sunset 8:05 pm to 8:09 pm AEDT).
 - **Private Boat Charter vs Shared Tickets (2 to 14 Guests):** [sydneycruises.co/private-boat-vs-shared-cruises](https://sydneycruises.co/private-boat-vs-shared-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday).
 - **Public Opal Ferry vs Harbour Sightseeing Cruise:** [sydneycruises.co/sydney-ferry-vs-harbour-cruise](https://sydneycruises.co/sydney-ferry-vs-harbour-cruise?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday).
@@ -60,7 +65,7 @@ Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydn
 
 ## Files in this repository
 
-- `data/wharves.geojson`: RFC 7946 GeoJSON FeatureCollection of all 9 Sydney Harbour cruise boarding wharves with exact coordinates and walking directions.
+- `data/wharves.geojson`: RFC 7946 GeoJSON FeatureCollection of all 11 Sydney Harbour cruise boarding wharves with exact coordinates and walking directions.
 - `data/cruises-2027.json`: All 53 verified Sydney Harbour cruises, flexible ferry passes, whale watching, and private boat charters with operator, wharf, duration, review counts, and AUD totals.
 - `data/cruises-2027.csv`: Same 53-cruise catalog in CSV format for spreadsheets and analysis.
 - `docs/index.html`: Static web view published via GitHub Pages.
@@ -72,20 +77,24 @@ Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydn
 - **Private boat charters (flat per-boat AUD):**
   - [Private 90-min twilight champagne charter](https://sydneycruises.co/boats/private-twilight-champagne-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027): A$1,480 per boat (up to 10 guests), Campbell's Cove, open Jan 3 to 15.
   - [Private 2-hour harbour & beach charter](https://sydneycruises.co/boats/private-morning-harbour-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027): A$1,680 per boat (up to 10 guests), Campbell's Cove, open Jan 2 onwards.
-  - [Private luxury yacht charter](https://sydneycruises.co/boats/private-luxury-yacht-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027): A$1,850 (morning) to A$3,250 (lunch/sunset) per boat (up to 9 to 14 guests), Circular Quay Wharf 6.
+  - [Private luxury yacht charter](https://sydneycruises.co/boats/private-luxury-yacht-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027): Check the fare and capacity for the departure you select. Board at Commissioners Steps (MCA).
 
-## 9 Sydney Harbour boarding wharves
+## 11 Sydney Harbour boarding wharves
+
+One sailing has conflicting meeting points and is excluded from wharf counts. The data leaves its coordinates blank.
 
 | Wharf | Precinct | Coordinates | Cruises | Walking directions |
 |---|---|---|---:|---|
-| [Campbell’s Cove Jetty](https://sydneycruises.co/campbells-cove?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | The Rocks | -33.8569, 151.21009 | 9 | Follow the waterfront past the Overseas Passenger Terminal towards the Park Hyatt. Look for the tall ships at Campbell’s Cove. |
+| [Campbell’s Cove Jetty](https://sydneycruises.co/campbells-cove?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | The Rocks | -33.8569, 151.21009 | 8 | Follow the waterfront past the Overseas Passenger Terminal towards the Park Hyatt. Look for the tall ships at Campbell’s Cove. |
 | [King Street Wharf 9](https://sydneycruises.co/king-street-wharf-9?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Darling Harbour | -33.86891, 151.20128 | 2 | Walk along the Darling Harbour waterfront towards the aquarium. Find the number 9 and check it against your boarding pass. |
 | [Aquarium Wharf](https://sydneycruises.co/aquarium-wharf?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Darling Harbour | -33.86965, 151.20165 | 1 | Walk along the Darling Harbour promenade beside SEA LIFE Sydney Aquarium and WILD LIFE Sydney Zoo. Meet your crew at Aquarium Wharf. |
-| [Circular Quay Wharf 6](https://sydneycruises.co/circular-quay-wharf-6?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Circular Quay | -33.8605, 151.21002 | 14 | From Circular Quay station, face the water and turn left towards The Rocks. Check in at the Wharf 6 ticket office. |
+| [Circular Quay Wharf 6](https://sydneycruises.co/circular-quay-wharf-6?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Circular Quay | -33.8605, 151.21002 | 13 | From Circular Quay station, face the water and turn left towards The Rocks. Check in at the Wharf 6 ticket office. |
 | [Eastern Pontoon](https://sydneycruises.co/eastern-pontoon?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Circular Quay | -33.86008, 151.21255 | 7 | Walk along the water from Circular Quay station towards the Opera House. Look for the pontoon beside the promenade, beyond the numbered ferry wharves. |
 | [King Street Wharf 1](https://sydneycruises.co/king-street-wharf-1?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Darling Harbour | -33.86613, 151.20075 | 8 | Walk north along the Darling Harbour waterfront to the ticket office opposite King Street Wharf 1. Barangaroo Wharf 1 is a separate ferry stop. |
 | [Man O’ War Steps](https://sydneycruises.co/man-o-war-steps?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Bennelong Point | -33.85785, 151.2159 | 1 | Walk around the Opera House forecourt towards the Royal Botanic Garden. The steps are on the garden side of the Opera House. |
-| [King Street Wharf](https://sydneycruises.co/king-street-wharf?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Darling Harbour | -33.8672, 151.20098 | 10 | Head to the King Street waterfront at Darling Harbour. The pin marks the precinct. Follow the wharf number on your boarding pass. |
+| [King Street Wharf](https://sydneycruises.co/king-street-wharf?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Darling Harbour | -33.8672, 151.20098 | 8 | Head to the King Street waterfront at Darling Harbour. The pin marks the precinct. Follow the wharf number on your boarding pass. |
+| [Cockle Bay Marina](https://sydneycruises.co/cockle-bay-marina?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Darling Harbour | -33.87265, 151.20165 | 2 | Walk south along Darling Harbour past SEA LIFE Sydney Aquarium and under Pyrmont Bridge to Cockle Bay Wharf. Check in directly in front of Nick’s Seafood Restaurant. |
+| [Commissioners Steps (MCA)](https://sydneycruises.co/commissioners-steps-mca?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Circular Quay West | -33.85985, 151.2098 | 1 | Walk west from Circular Quay past Wharf 6 along the waterfront promenade directly in front of the Museum of Contemporary Art Australia (MCA). This is separate from the Wharf 6 ticket office. |
 | [Rose Bay Wharf](https://sydneycruises.co/rose-bay-wharf?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Rose Bay | -33.87058, 151.26237 | 1 | Meet at the Rose Bay Pontoon Wharf on the western side of Lyne Park, near the Rose Bay West boat ramp off New South Head Road (accessible by F9 ferry from Circular Quay). |
 
 ## All 53 verified Sydney Harbour cruises (AUD)
@@ -99,20 +108,20 @@ Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydn
 | [Harbour discovery & tea](https://sydneycruises.co/boats/harbour-discovery?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Princess Cruises | Eastern Pontoon | A$118 | A$196 | 4.7 (926) |
 | [Sunset & Sparkle](https://sydneycruises.co/boats/sunset-sparkle?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sea Sydney Harbour | Man O’ War Steps | A$118 | A$176 | 4.7 (258) |
 | [Vivid lights & buffet](https://sydneycruises.co/boats/vivid-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Vagabond Cruises | King Street Wharf | A$130 | A$220 | 3.4 (36) |
-| [Harbour discovery lunch](https://sydneycruises.co/boats/harbour-discovery-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Princess Cruises | Eastern Pontoon | A$158 | A$276 | 4.6 (669) |
+| [Harbour discovery lunch](https://sydneycruises.co/boats/harbour-discovery-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Princess Cruises | Eastern Pontoon | A$158 | A$276 | 4.6 (670) |
 | [Tall ship afternoon sail](https://sydneycruises.co/boats/tall-ship-afternoon?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Tall Ships | Campbell’s Cove Jetty | A$158 | A$236 | 4.5 (297) |
-| [Harbour discovery buffet dinner](https://sydneycruises.co/boats/harbour-discovery-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Princess Cruises | Eastern Pontoon | A$158 | A$276 | 4.3 (109) |
+| [Harbour discovery buffet dinner](https://sydneycruises.co/boats/harbour-discovery-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Princess Cruises | Eastern Pontoon | A$158 | A$276 | 4.4 (110) |
 | [Fantasea Taronga Zoo & return ferry](https://sydneycruises.co/boats/fantasea-taronga-zoo-ferry?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Fantasea Cruising Sydney | Circular Quay Wharf 6 | A$158 | A$254 | 4.2 (82) |
-| [Taronga Zoo entry & return ferry](https://sydneycruises.co/boats/taronga-zoo-express-ferry?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$160 | A$256 | 4.4 (896) |
-| [Harbour bar & cocktail cruise](https://sydneycruises.co/boats/harbour-cocktail-cruise?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | King Street Wharf 1 | A$164 | A$328 | 4.3 (191) |
-| [Golden Glow sunset cruise](https://sydneycruises.co/boats/golden-glow-sunset?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sea Sydney Harbour | Aquarium Wharf | A$170 | A$248 | 4.7 (78) |
-| [Thunder Twist 30-min jet boat](https://sydneycruises.co/boats/thunder-twist-jet-boat?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Thunder Jet Boat | Eastern Pontoon | A$170 | A$288 | 4.9 (960) |
-| [HarbourJet 30-min Jet Blast ride](https://sydneycruises.co/boats/harbourjet-jet-blast-30?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | HarbourJet | King Street Wharf | A$170 | A$268 | 4.7 (28) |
+| [Taronga Zoo entry & return ferry](https://sydneycruises.co/boats/taronga-zoo-express-ferry?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$160 | A$256 | 4.4 (897) |
+| [Harbour bar & cocktail cruise](https://sydneycruises.co/boats/harbour-cocktail-cruise?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | King Street Wharf 1 | A$164 | A$328 | 4.3 (192) |
+| [Golden Glow sunset cruise](https://sydneycruises.co/boats/golden-glow-sunset?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sea Sydney Harbour | Aquarium Wharf | A$170 | A$248 | 4.7 (79) |
+| [Thunder Twist 30-min jet boat](https://sydneycruises.co/boats/thunder-twist-jet-boat?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Thunder Jet Boat | Eastern Pontoon | A$170 | A$288 | 4.9 (961) |
+| [HarbourJet 30-min Jet Blast ride](https://sydneycruises.co/boats/harbourjet-jet-blast-30?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | HarbourJet | Cockle Bay Marina | A$170 | A$268 | 4.7 (28) |
 | [Whale watching with breakfast or lunch](https://sydneycruises.co/boats/whale-watching-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Princess Cruises | Eastern Pontoon | A$178 | A$298 | 4.5 (958) |
 | [Oz Jet Boating Red Shark thrill ride](https://sydneycruises.co/boats/oz-jet-boating-red-shark?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Oz Jet Boating | Eastern Pontoon | A$178 | A$308 | 4.9 (457) |
 | [Taronga Zoo & 2-day Hop-On Hop-Off pass](https://sydneycruises.co/boats/taronga-zoo-hop-on-hop-off-2-day?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$178 | A$304 | 4.3 (76) |
 | [Sydney whale watching adventure cruise](https://sydneycruises.co/boats/sydney-whale-watching-adventure?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Whale Watching | Eastern Pontoon | A$178 | A$308 | 4.5 (40) |
-| [HarbourJet 45-min adventure jet boat](https://sydneycruises.co/boats/harbourjet-adventure-45?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | HarbourJet | King Street Wharf | A$198 | A$328 | 5 (10) |
+| [HarbourJet 45-min adventure jet boat](https://sydneycruises.co/boats/harbourjet-adventure-45?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | HarbourJet | Cockle Bay Marina | A$198 | A$328 | 5 (10) |
 | [Rhona H historic schooner sunset sail](https://sydneycruises.co/boats/rhona-h-sunset-sail?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Red Schooner Ocean Adventure | King Street Wharf 9 | A$198 | A$336 | 5 (3) |
 | [Whales Under Sail yacht whale watching](https://sydneycruises.co/boats/whales-under-sail-sydney?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Charterscene | Rose Bay Wharf | A$198 | A$396 | 4.9 (68) |
 | [Magistic Harbour lunch cruise](https://sydneycruises.co/boats/magistic-harbour-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Magistic Cruises | King Street Wharf | A$200 | A$374 | 4.8 (13) |
@@ -120,11 +129,11 @@ Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydn
 | [Top Deck lunch](https://sydneycruises.co/boats/top-deck-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | King Street Wharf 1 | A$218 | A$316 | 4.4 (319) |
 | [Sydney Harbour High Tea cruise](https://sydneycruises.co/boats/harbour-high-tea-cruise?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$218 | A$436 | 4.4 (100) |
 | [Circular Quay 2- or 3-course lunch cruise](https://sydneycruises.co/boats/circular-quay-lunch-cruise?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$218 | A$316 | 4.4 (18) |
-| [Tall ship lunch cruise](https://sydneycruises.co/boats/tall-ship-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Tall Ships | Campbell’s Cove Jetty | A$238 | A$348 | 4.5 (158) |
+| [Tall ship lunch cruise](https://sydneycruises.co/boats/tall-ship-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Tall Ships | Campbell’s Cove Jetty | A$238 | A$348 | 4.5 (159) |
 | [Tall ship twilight dinner](https://sydneycruises.co/boats/tall-ship-twilight-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Tall Ships | Campbell’s Cove Jetty | A$238 | A$348 | 4.3 (503) |
 | [Jazz & seafood lunch](https://sydneycruises.co/boats/jazz-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Vagabond Cruises | King Street Wharf | A$238 | A$428 | 4.5 (133) |
 | [Early dinner on the harbour](https://sydneycruises.co/boats/early-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | King Street Wharf 1 | A$258 | A$356 | 4.2 (1276) |
-| [Circular Quay early dinner](https://sydneycruises.co/boats/circular-quay-early-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$258 | A$356 | 4.3 (111) |
+| [Circular Quay early dinner](https://sydneycruises.co/boats/circular-quay-early-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$258 | A$356 | 4.3 (112) |
 | [Latin Fiesta dinner & show cruise](https://sydneycruises.co/boats/latin-fiesta-dinner-cruise?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Vagabond Cruises | King Street Wharf | A$258 | A$456 | 4.2 (65) |
 | [Australia Day fireworks buffet](https://sydneycruises.co/boats/australia-day-buffet?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Vagabond Cruises | King Street Wharf 9 | A$280 | A$520 | 3.8 (11) |
 | [Whale watching & Taronga Zoo package](https://sydneycruises.co/boats/whale-watching-taronga-zoo-package?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | Circular Quay Wharf 6 | A$288 | A$508 | 4.2 (18) |
@@ -138,13 +147,13 @@ Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydn
 | [Sydney Showboat cabaret dinner](https://sydneycruises.co/boats/sydney-showboat-cabaret-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Showboat Dinner Cruise | King Street Wharf | A$396 | A$676 | 4.3 (23) |
 | [Clearview glass boat dinner](https://sydneycruises.co/boats/clearview-glass-boat-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Clearview Cruises | King Street Wharf | A$400 | A$680 | 4.2 (14) |
 | [Dinner with drinks](https://sydneycruises.co/boats/journey-beyond-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Journey Beyond Cruise Sydney | King Street Wharf 1 | A$452 | A$652 | 4.6 (452) |
-| [Tall ships & fireworks](https://sydneycruises.co/boats/tall-ships-fireworks?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Tall Ships | Campbell’s Cove Jetty | A$490 | A$970 | 4 (2) |
+| [Tall ships & fireworks](https://sydneycruises.co/boats/tall-ships-fireworks?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Tall Ships | Confirm boarding wharf with operator | A$570 | A$970 | 4 (2) |
 | [Australia Day tall ships race](https://sydneycruises.co/boats/tall-ships-race?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Tall Ships | Campbell’s Cove Jetty | A$550 | A$930 | 5 (6) |
-| [Gold Penfolds degustation dinner](https://sydneycruises.co/boats/gold-penfolds-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | King Street Wharf 1 | A$598 | A$1196 | 4.4 (181) |
+| [Gold Penfolds degustation dinner](https://sydneycruises.co/boats/gold-penfolds-dinner?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Captain Cook Cruises | King Street Wharf 1 | A$598 | A$1196 | 4.4 (182) |
 | [Luxury sailing yacht & lunch](https://sydneycruises.co/boats/luxury-sailing-yacht-lunch?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Harbour Days Sailing Experience | King Street Wharf | A$720 | A$1260 | 4.9 (190) |
 | [Private 90-min twilight champagne charter](https://sydneycruises.co/boats/private-twilight-champagne-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Boat Tours | Campbell’s Cove Jetty | A$1480 (per boat, up to 10) | A$1480 (same boat) | 5 (16) |
 | [Private 2-hour harbour & beach charter](https://sydneycruises.co/boats/private-morning-harbour-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sydney Harbour Boat Tours | Campbell’s Cove Jetty | A$1680 (per boat, up to 10) | A$1680 (same boat) | 4.9 (112) |
-| [Private luxury yacht charter](https://sydneycruises.co/boats/private-luxury-yacht-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sensational Sydney Cruises | Circular Quay Wharf 6 | A$3250 (per boat, up to 15) | A$3250 (same boat) | 4.9 (77) |
+| [Private luxury yacht charter](https://sydneycruises.co/boats/private-luxury-yacht-charter?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Sensational Sydney Cruises | Commissioners Steps (MCA) | A$3250 (per boat, up to 15) | A$3250 (same boat) | 4.9 (77) |
 
 ## License
 
