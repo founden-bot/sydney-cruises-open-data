@@ -1,8 +1,24 @@
 # Sydney Harbour Cruises Open Data (2027)
 
-Structured, machine-readable dataset of **53 verified Sydney Harbour cruises and private boat charters** and **11 boarding wharves** across Circular Quay, The Rocks, Darling Harbour, and Rose Bay, maintained by [Sydney Cruises (sydneycruises.co)](https://sydneycruises.co/?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027).
+Structured, machine-readable dataset of **54 verified Sydney Harbour cruises and private boat charters** and **11 boarding wharves** across Circular Quay, The Rocks, Darling Harbour, and Rose Bay, maintained by [Sydney Cruises (sydneycruises.co)](https://sydneycruises.co/?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027).
 
 All fares are calculated in **Australian dollars (AUD)** for real group sizes (2 adults, family of 4 with children aged 6 and 10, or flat rates per private boat), with times in **Australia/Sydney** local time.
+
+## Australia Day 2027 (Tuesday 26 January) & January School Holidays (2 to 27 January)
+
+Verified live AUD group totals across all 5 Australia Day 2027 event sailings ([full interactive comparison](https://sydneycruises.co/australia-day-sydney-harbour-cruises)):
+
+| Sailing & Boarding Wharf | Time (AEDT) | Events Viewed | Food & Drinks | 2 Adults (AUD) | Family of 4 (ages 6 & 10) |
+|---|---|---|---|---|---|
+| **Magistic Evening Fireworks Spectator** (King St Wharf 3) | 7:50 pm (boards 7:30 pm) | Australia Day Live, Lit Vessels Parade & fireworks | BYO food + 1 free drink (no BYO drinks) | **A** | **A** |
+| **Vagabond Fireworks Buffet & DJ** (King St Wharf 9) | 7:00 pm | Australia Day Live & Circular Quay fireworks | 3-course seafood & carvery buffet (cash bar) | **A** | **A** |
+| **Southern Swan Tall Ships Fireworks BBQ** (confirm wharf) | 6:00 pm | Evening tall ship sail & fireworks | BBQ dinner + open bar drinks included (ages 4+) | **A** | **A** |
+| **Magistic Daytime Ferrython Spectator** (King St Wharf 3) | 11:30 am (boards 11:00 am) | Midday Salute, Ferrython, Tall Ships & Harbour Parade | BYO food + 1 free drink (infants 0 to 3 free) | **A** | **A** |
+| **Southern Swan Tall Ships Race & Lunch** (Campbell's Cove) | 10:00 am | Sails inside official Tall Ships Race | Lunch + open bar drinks included (ages 4+) | **A** | **A** |
+
+* Circular Quay public ferries pause **11:45 am to 12:45 pm** (Ferrython) and **7:00 pm to 10:00 pm** (Australia Day Live & fireworks). Captain Cook Hop-On Hop-Off is closed all day on 26 Jan.
+* NSW public school summer holidays run through **Wednesday 27 January 2027** ([school holiday outing calculator](https://sydneycruises.co/sydney-school-holiday-activities)).
+* Machine-readable JSON: [data/january-2027-and-australia-day.json](./data/january-2027-and-australia-day.json) · Remote MCP v1.2.1:
 
 ## Quick links (live interactive tools)
 
@@ -39,7 +55,7 @@ Darling Harbour lists no regular January fireworks. Free displays at Cockle Bay 
 - **Public Opal Ferry vs Harbour Sightseeing Cruise:** [sydneycruises.co/sydney-ferry-vs-harbour-cruise](https://sydneycruises.co/sydney-ferry-vs-harbour-cruise?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday).
 - **Cruise Ship Port Days (OPT & White Bay):** [sydneycruises.co/sydney-cruise-ship-terminal-harbour-cruises](https://sydneycruises.co/sydney-cruise-ship-terminal-harbour-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday) | **Checkout-Day Luggage & SYD Flight Planner:** [sydneycruises.co/sydney-checkout-day-luggage-harbour-cruises](https://sydneycruises.co/sydney-checkout-day-luggage-harbour-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday).
 - **January Coastal & Whale Watching Guide:** [sydneycruises.co/sydney-whale-watching-coastal-cruises](https://sydneycruises.co/sydney-whale-watching-coastal-cruises?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday) | **School Holiday Family Outings:** [sydneycruises.co/sydney-school-holiday-activities](https://sydneycruises.co/sydney-school-holiday-activities?utm_source=github&utm_medium=open_data&utm_campaign=jan2027-ausday).
-- **Keyless Remote MCP Server v1.2.0 (16 tools, 11 wharves, zero auth):** `https://sydneycruises.co/api/mcp` — tools: `search_sydney_cruises`, `compare_sydney_family_outings`, `compare_sydney_ferry_vs_cruise`, `get_cruise_details`, `find_private_sydney_charter`, `get_wharf_departures`, `get_sydney_holiday_cruises`, `match_port_call_cruises`, `check_preshow_sydney_cruises`, `check_wheelchair_sydney_cruises`, `compare_sydney_lunch_dinner_cruises`, `compare_sydney_dinner_sunset_cruises`, `plan_sydney_arrival_day_cruise`, `plan_sydney_checkout_day_cruise`, `compare_sydney_whale_and_coastal_cruises`, `compare_sydney_operators`.
+- **Keyless Remote MCP Server v1.2.1 (16 tools, 11 wharves, zero auth):** `https://sydneycruises.co/api/mcp` — tools: `search_sydney_cruises`, `compare_sydney_family_outings`, `compare_sydney_ferry_vs_cruise`, `get_cruise_details`, `find_private_sydney_charter`, `get_wharf_departures`, `get_sydney_holiday_cruises`, `match_port_call_cruises`, `check_preshow_sydney_cruises`, `check_wheelchair_sydney_cruises`, `compare_sydney_lunch_dinner_cruises`, `compare_sydney_dinner_sunset_cruises`, `plan_sydney_arrival_day_cruise`, `plan_sydney_checkout_day_cruise`, `compare_sydney_whale_and_coastal_cruises`, `compare_sydney_operators`.
 
 ## Remote MCP Server & Live API (for AI Assistants)
 
@@ -66,7 +82,7 @@ Tools exposed: `search_sydney_cruises`, `get_cruise_details`, `find_private_sydn
 ## Files in this repository
 
 - `data/wharves.geojson`: RFC 7946 GeoJSON FeatureCollection of all 11 Sydney Harbour cruise boarding wharves with exact coordinates and walking directions.
-- `data/cruises-2027.json`: All 53 verified Sydney Harbour cruises, flexible ferry passes, whale watching, and private boat charters with operator, wharf, duration, review counts, and AUD totals.
+- `data/cruises-2027.json`: All 54 verified Sydney Harbour cruises, flexible ferry passes, whale watching, and private boat charters with operator, wharf, duration, review counts, and AUD totals.
 - `data/cruises-2027.csv`: Same 53-cruise catalog in CSV format for spreadsheets and analysis.
 - `docs/index.html`: Static web view published via GitHub Pages.
 
@@ -97,7 +113,7 @@ One sailing has conflicting meeting points and is excluded from wharf counts. Th
 | [Commissioners Steps (MCA)](https://sydneycruises.co/commissioners-steps-mca?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Circular Quay West | -33.85985, 151.2098 | 1 | Walk west from Circular Quay past Wharf 6 along the waterfront promenade directly in front of the Museum of Contemporary Art Australia (MCA). This is separate from the Wharf 6 ticket office. |
 | [Rose Bay Wharf](https://sydneycruises.co/rose-bay-wharf?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027) | Rose Bay | -33.87058, 151.26237 | 1 | Meet at the Rose Bay Pontoon Wharf on the western side of Lyne Park, near the Rose Bay West boat ramp off New South Head Road (accessible by F9 ferry from Circular Quay). |
 
-## All 53 verified Sydney Harbour cruises (AUD)
+## All 54 verified Sydney Harbour cruises (AUD)
 
 The `max_travelers` field is the group limit for the listed two-adult or whole-boat fare. Limits can vary by departure. A scheduled fare does not confirm seats.
 
