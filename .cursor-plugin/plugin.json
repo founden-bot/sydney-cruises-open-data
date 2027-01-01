@@ -1,7 +1,7 @@
 {
   "name": "sydney-cruises",
-  "version": "1.2.0",
-  "description": "Keyless read-only MCP server with 16 live tools comparing 53 Sydney Harbour cruises, sunset dinners, Australia Day (26 Jan) fireworks, Jan 1-2 recovery sailings, school-holiday outings, coastal/whale cruises, private charters, and 11 boarding wharves in AUD.",
+  "version": "1.2.1",
+  "description": "Keyless read-only MCP server with 16 live tools comparing 54 Sydney Harbour cruises, sunset dinners, Australia Day (26 Jan) fireworks & Ferrython, Lunar New Year (6 Feb) fireworks, Valentine's Day (14 Feb) dusk timing, school-holiday outings, coastal/whale cruises, private charters, and 11 boarding wharves in AUD.",
   "author": {
     "name": "O-mega Enterprise, Inc.",
     "email": "hello@sydneycruises.co"
@@ -16,7 +16,8 @@
     "travel",
     "boat-charter",
     "australia-day",
-    "mcp"
+    "mcp",
+    "valentines-day"
   ],
   "logo": "assets/logo.svg",
   "mcpServers": "./mcp.json"
