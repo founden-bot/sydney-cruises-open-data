@@ -180,3 +180,10 @@ Data in `data/` is published under [CC BY 4.0](https://creativecommons.org/licen
 ## Markdown Content Negotiation & AI Discovery
 
 Every public page on `sydneycruises.co` supports `Accept: text/markdown` content negotiation (rewriting to `/api/markdown`) with `X-Markdown-Tokens` and HTTP `Link` headers pointing to the live Streamable HTTP MCP server (`https://sydneycruises.co/api/mcp`) and open dataset API (`https://sydneycruises.co/api/dataset`).
+
+## Valentine's Day 2027 (Sunday 14 February) Dinner & Sunset Dataset
+
+- Machine-readable JSON: [`data/valentines-2027.json`](data/valentines-2027.json) (CC-BY-4.0)
+- Sydney Harbour solar timing on 14 Feb 2027: Golden hour **7:16 pm AEDT**, Sunset **7:50 pm AEDT**, Civil twilight / harbour lights **8:16 pm AEDT**.
+- 10 live-verified evening/sunset/dinner/private sailings from **A$118** (BYO Sunset & Sparkle) to **A$410** (Clearview 360-degree glass boat wine-paired dinner, 7:15 pm to 9:15 pm) and **A$598** (Gold Penfolds 6-course degustation).
+- Interactive live comparison & drinks/window-seat calculator: [Sydney Harbour Dinner, Sunset & Valentine's Cruises](https://sydneycruises.co/sydney-harbour-dinner-sunset-cruises?date=2027-02-14&utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027)
