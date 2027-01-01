@@ -18,7 +18,7 @@ Verified live AUD group totals across all 5 Australia Day 2027 event sailings ([
 
 * Circular Quay public ferries pause **11:45 am to 12:45 pm** (Ferrython) and **7:00 pm to 10:00 pm** (Australia Day Live & fireworks). Captain Cook Hop-On Hop-Off is closed all day on 26 Jan.
 * NSW public school summer holidays run through **Wednesday 27 January 2027** ([school holiday outing calculator](https://sydneycruises.co/sydney-school-holiday-activities)).
-* Machine-readable JSON: [data/january-2027-and-australia-day.json](./data/january-2027-and-australia-day.json) · Remote MCP v1.2.1:
+* Machine-readable JSON: [data/january-2027-and-australia-day.json](./data/january-2027-and-australia-day.json) · Remote MCP v1.2.1: `https://sydneycruises.co/api/mcp`
 
 ## Quick links (live interactive tools)
 
