@@ -1,0 +1,147 @@
+{
+  "dataset": "Sydney Harbour Valentine's Day 2027 (14 February) Dinner, Sunset & Private Cruises",
+  "date": "2027-02-14",
+  "weekday": "Sunday",
+  "timezone": "Australia/Sydney (AEDT, UTC+11)",
+  "license": "CC-BY-4.0",
+  "source": "https://sydneycruises.co/sydney-harbour-dinner-sunset-cruises?date=2027-02-14&adults=2&utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027",
+  "verified_at": "2027-01-01",
+  "solar_sydney_harbour": {
+    "golden_hour_aedt": "19:16",
+    "sunset_aedt": "19:50",
+    "civil_twilight_harbour_lights_aedt": "20:16",
+    "timing_note": "5:00 pm and 5:30 pm early dinners return before sunset (7:50 pm AEDT). Choose 6:00 pm to 7:15 pm departures to catch golden hour, sunset, and illuminated city lights."
+  },
+  "group_basis": {
+    "adults": 2,
+    "currency": "AUD",
+    "drinks_estimate_per_adult_when_excluded": 2,
+    "est_drink_price_aud": 16
+  },
+  "sailings": [
+    {
+      "slug": "sunset-sparkle",
+      "name": "Sunset & Sparkle",
+      "operator": "Sea Sydney Harbour",
+      "wharf": "Man O' War Steps",
+      "window": "19:00-20:00",
+      "sky_match": "Golden hour & sunset",
+      "live_ticket_aud_for_2": 118,
+      "est_all_in_aud_for_2": 118,
+      "drinks_seating": "BYO wine allowed, grazing platter included, open harbour deck",
+      "url": "https://sydneycruises.co/boats/sunset-sparkle?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "harbour-discovery-dinner",
+      "name": "Harbour discovery buffet dinner",
+      "operator": "Sydney Princess Cruises",
+      "wharf": "Circular Quay Eastern Pontoon",
+      "window": "18:00-20:00",
+      "sky_match": "Golden hour & sunset",
+      "live_ticket_aud_for_2": 158,
+      "est_all_in_aud_for_2": 222,
+      "drinks_seating": "Drinks extra at bar, indoor saloon + outer deck",
+      "url": "https://sydneycruises.co/boats/harbour-discovery-dinner?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "harbour-cocktail-cruise",
+      "name": "Harbour bar & cocktail cruise",
+      "operator": "Captain Cook Cruises",
+      "wharf": "King Street Wharf 1",
+      "window": "17:00-19:00",
+      "sky_match": "Daylight finish (before sunset)",
+      "live_ticket_aud_for_2": 164,
+      "est_all_in_aud_for_2": 196,
+      "drinks_seating": "Welcome drink included, open harbour deck",
+      "url": "https://sydneycruises.co/boats/harbour-cocktail-cruise?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "golden-glow-sunset",
+      "name": "Golden Glow sunset cruise",
+      "operator": "Sea Sydney Harbour",
+      "wharf": "Aquarium Wharf",
+      "window": "18:45-20:15",
+      "sky_match": "Golden hour, sunset & dusk",
+      "live_ticket_aud_for_2": 170,
+      "est_all_in_aud_for_2": 234,
+      "drinks_seating": "Drinks extra at bar, open harbour deck",
+      "url": "https://sydneycruises.co/boats/golden-glow-sunset?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "rhona-h-sunset-sail",
+      "name": "Rhona H historic schooner sunset sail",
+      "operator": "Red Schooner Ocean Adventure",
+      "wharf": "King Street Wharf 9",
+      "window": "18:00-20:00",
+      "sky_match": "Golden hour & sunset",
+      "live_ticket_aud_for_2": 198,
+      "est_all_in_aud_for_2": 262,
+      "drinks_seating": "Drinks extra at bar, historic timber schooner deck",
+      "url": "https://sydneycruises.co/boats/rhona-h-sunset-sail?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "early-dinner",
+      "name": "Early dinner on the harbour",
+      "operator": "Captain Cook Cruises",
+      "wharf": "King Street Wharf 1",
+      "window": "17:00-18:45",
+      "sky_match": "Daylight finish (before sunset)",
+      "live_ticket_aud_for_2": 258,
+      "est_all_in_aud_for_2": 322,
+      "drinks_seating": "Drinks extra at bar, select Window ticket to guarantee glass-side table",
+      "url": "https://sydneycruises.co/boats/early-dinner?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "circular-quay-early-dinner",
+      "name": "Circular Quay early dinner",
+      "operator": "Captain Cook Cruises",
+      "wharf": "Circular Quay Wharf 6",
+      "window": "17:30-19:30",
+      "sky_match": "Daylight finish (before sunset)",
+      "live_ticket_aud_for_2": 258,
+      "est_all_in_aud_for_2": 322,
+      "drinks_seating": "Drinks extra at bar, select Window ticket to guarantee glass-side table",
+      "url": "https://sydneycruises.co/boats/circular-quay-early-dinner?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "clearview-glass-boat-dinner",
+      "name": "Clearview glass boat dinner",
+      "operator": "Clearview Cruises",
+      "wharf": "King Street Wharf 5",
+      "window": "19:15-21:15",
+      "sky_match": "Sunset + full harbour lights",
+      "live_ticket_aud_for_2": 410,
+      "est_all_in_aud_for_2": 410,
+      "drinks_seating": "Wine pairing included, 360-degree glass dining saloon",
+      "url": "https://sydneycruises.co/boats/clearview-glass-boat-dinner?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "gold-penfolds-dinner",
+      "name": "Gold Penfolds degustation dinner",
+      "operator": "Captain Cook Cruises",
+      "wharf": "King Street Wharf 1",
+      "window": "17:00-19:00",
+      "sky_match": "Daylight finish (before sunset)",
+      "live_ticket_aud_for_2": 598,
+      "est_all_in_aud_for_2": 598,
+      "drinks_seating": "6-course degustation + Penfolds wine pairing included, Window option available",
+      "url": "https://sydneycruises.co/boats/gold-penfolds-dinner?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    },
+    {
+      "slug": "private-twilight-champagne-charter",
+      "name": "Private 90-min twilight champagne charter",
+      "operator": "Sydney Harbour Boat Tours",
+      "wharf": "Campbell's Cove Jetty",
+      "window": "17:00-18:30",
+      "sky_match": "Daylight finish (before sunset)",
+      "live_ticket_aud_for_2": 1480,
+      "est_all_in_aud_for_2": 1512,
+      "drinks_seating": "Flat private boat & skipper for up to 10 guests, champagne included",
+      "url": "https://sydneycruises.co/boats/private-twilight-champagne-charter?utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027"
+    }
+  ],
+  "february_darling_harbour_fireworks_2027": [
+    "2027-02-06T21:00+11:00",
+    "2027-02-20T21:00+11:00"
+  ]
+}
