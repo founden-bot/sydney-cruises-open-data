@@ -198,3 +198,5 @@ Every public page on `sydneycruises.co` supports `Accept: text/markdown` content
 - Sydney Harbour solar timing on 14 Feb 2027: Golden hour **7:16 pm AEDT**, Sunset **7:50 pm AEDT**, Civil twilight / harbour lights **8:16 pm AEDT**.
 - 10 live-verified evening/sunset/dinner/private sailings from **A$118** (BYO Sunset & Sparkle) to **A$410** (Clearview 360-degree glass boat wine-paired dinner, 7:15 pm to 9:15 pm) and **A$598** (Gold Penfolds 6-course degustation).
 - Interactive live comparison & drinks/window-seat calculator: [Sydney Harbour Dinner, Sunset & Valentine's Cruises](https://sydneycruises.co/sydney-harbour-dinner-sunset-cruises?date=2027-02-14&utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027)
+
+- **2027 BYO Sydney Harbour Cruises & Boat Hire (Live AUD Guide & JSON)**: [HTML Guide](https://founden-bot.github.io/sydney-cruises-open-data/byo-sydney-harbour-cruises-2027.html) · [JSON Dataset](https://raw.githubusercontent.com/founden-bot/sydney-cruises-open-data/main/data/byo-sydney-harbour-cruises-2027.json) · [Live Calculator](https://sydneycruises.co/byo-sydney-harbour-cruises)
