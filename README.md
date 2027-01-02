@@ -6,15 +6,15 @@ All fares are calculated in **Australian dollars (AUD)** for real group sizes (2
 
 ## Australia Day 2027 (Tuesday 26 January) & January School Holidays (2 to 27 January)
 
-Verified live AUD group totals across all 5 Australia Day 2027 event sailings ([full interactive comparison](https://sydneycruises.co/australia-day-sydney-harbour-cruises)):
+Verified live AUD group totals across all 5 Australia Day 2027 event sailings ([full interactive comparison](https://sydneycruises.co/australia-day-sydney-harbour-cruises) · [standalone HTML table](https://founden-bot.github.io/sydney-cruises-open-data/australia-day-2027-sydney-harbour-cruises.html) · [OpenAPI 3.1](https://sydneycruises.co/openapi.json)):
 
 | Sailing & Boarding Wharf | Time (AEDT) | Events Viewed | Food & Drinks | 2 Adults (AUD) | Family of 4 (ages 6 & 10) |
 |---|---|---|---|---|---|
-| **Magistic Evening Fireworks Spectator** (King St Wharf 3) | 7:50 pm (boards 7:30 pm) | Australia Day Live, Lit Vessels Parade & fireworks | BYO food + 1 free drink (no BYO drinks) | **A** | **A** |
-| **Vagabond Fireworks Buffet & DJ** (King St Wharf 9) | 7:00 pm | Australia Day Live & Circular Quay fireworks | 3-course seafood & carvery buffet (cash bar) | **A** | **A** |
-| **Southern Swan Tall Ships Fireworks BBQ** (confirm wharf) | 6:00 pm | Evening tall ship sail & fireworks | BBQ dinner + open bar drinks included (ages 4+) | **A** | **A** |
-| **Magistic Daytime Ferrython Spectator** (King St Wharf 3) | 11:30 am (boards 11:00 am) | Midday Salute, Ferrython, Tall Ships & Harbour Parade | BYO food + 1 free drink (infants 0 to 3 free) | **A** | **A** |
-| **Southern Swan Tall Ships Race & Lunch** (Campbell's Cove) | 10:00 am | Sails inside official Tall Ships Race | Lunch + open bar drinks included (ages 4+) | **A** | **A** |
+| **Magistic Evening Fireworks Spectator** (King St Wharf 3) | 7:50 pm (boards 7:30 pm) | Australia Day Live, Lit Vessels Parade & fireworks | BYO food + 1 free drink (no BYO drinks) | **A$190** | **A$340** |
+| **Vagabond Fireworks Buffet & DJ** (King St Wharf 9) | 7:00 pm | Australia Day Live & Circular Quay fireworks | 3-course seafood & carvery buffet (cash bar) | **A$280** | **A$520** |
+| **Southern Swan Tall Ships Fireworks BBQ** (confirm wharf) | 6:00 pm | Evening tall ship sail & fireworks | BBQ dinner + open bar drinks included (ages 4+) | **A$570** | **A$970** |
+| **Magistic Daytime Ferrython Spectator** (King St Wharf 3) | 11:30 am (boards 11:00 am) | Midday Salute, Ferrython, Tall Ships & Harbour Parade | BYO food + 1 free drink (infants 0 to 3 free) | **A$190** | **A$320** |
+| **Southern Swan Tall Ships Race & Lunch** (Campbell's Cove) | 10:00 am | Sails inside official Tall Ships Race | Lunch + open bar drinks included (ages 4+) | **A$550** | **A$930** |
 
 * Circular Quay public ferries pause **11:45 am to 12:45 pm** (Ferrython) and **7:00 pm to 10:00 pm** (Australia Day Live & fireworks). Captain Cook Hop-On Hop-Off is closed all day on 26 Jan.
 * NSW public school summer holidays run through **Wednesday 27 January 2027** ([school holiday outing calculator](https://sydneycruises.co/sydney-school-holiday-activities)).
