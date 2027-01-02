@@ -218,3 +218,4 @@ Every public page on `sydneycruises.co` supports `Accept: text/markdown` content
 - [January 2027 Sydney Cruise Ship Port Calls (32 Confirmed OPT, White Bay & Athol Bay Arrivals) Shore Excursion & Harbour Cruise AUD Guide (PDF)](https://founden-bot.github.io/sydney-cruises-open-data/pdfs/Sydney-Cruise-Ship-Port-Calls-Jan-2027-Shore-Guide.pdf)
 - [January 2027 Sydney Cruise Ship Port Calls (32 Confirmed Calls, CSV)](https://founden-bot.github.io/sydney-cruises-open-data/data/jan-2027-sydney-cruise-ship-port-calls.csv)
 - [Australia Day (26 Jan 2027) & Summer BYO Sydney Harbour Cruises Live AUD Break-Even Guide (PDF)](https://founden-bot.github.io/sydney-cruises-open-data/pdfs/Sydney-Harbour-Australia-Day-BYO-Cruises-2027-AUD-Guide.pdf)
+- [2027 Sydney Harbour Cruises International Quick-Reference Guide (Español, Français, Deutsch, 日本語 — PDF)](https://founden-bot.github.io/sydney-cruises-open-data/pdfs/Sydney-Harbour-Cruises-2027-ES-FR-DE-JA-Guide.pdf)
