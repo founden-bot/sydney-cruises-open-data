@@ -1,0 +1,215 @@
+{
+  "title": "Sydney Harbour Cruises Jan 2-16, 2027 Live AUD Fares & Wharf Guide",
+  "source": "https://sydneycruises.co/",
+  "mcp_endpoint": "https://sydneycruises.co/api/mcp",
+  "license": "CC-BY-4.0",
+  "currency": "AUD",
+  "timezone": "Australia/Sydney (AEDT, UTC+11)",
+  "verified_at": "2027-01-02",
+  "window": "2027-01-02 to 2027-01-16",
+  "summer_sunset_timing": {
+    "golden_hour": "7:33 pm AEDT",
+    "sunset": "8:09 pm to 8:10 pm AEDT",
+    "civil_dusk_harbour_lights": "8:38 pm AEDT",
+    "key_rule": "5:00 pm early dinners return before sunset. Book a 6:10 pm to 7:15 pm departure to see both golden hour and illuminated Opera House/Bridge."
+  },
+  "precinct_comparison": {
+    "circular_quay_and_rocks": {
+      "cruises_count": 29,
+      "wharves": [
+        "Circular Quay Wharf 6",
+        "Eastern Pontoon",
+        "Campbell's Cove Jetty",
+        "Man O' War Steps"
+      ],
+      "best_for": "Daytime sightseeing, Hop-On Hop-Off passes, Taronga Zoo ferries, Tall Ships, and lowest family AUD fares",
+      "two_adult_from_aud": 64,
+      "family_4_from_aud": 116,
+      "url": "https://sydneycruises.co/circular-quay-vs-darling-harbour-cruises"
+    },
+    "darling_harbour": {
+      "cruises_count": 22,
+      "sunset_dinner_count": 14,
+      "wharves": [
+        "King Street Wharf 1",
+        "King Street Wharf 9",
+        "King Street Wharf",
+        "Aquarium Wharf",
+        "Cockle Bay Marina"
+      ],
+      "best_for": "Evening sunset & dinner cruises (14 of 22 sunset/dinner vessels), glass boats, cabaret showboats, and jet boats",
+      "two_adult_from_aud": 164,
+      "family_4_from_aud": 248,
+      "url": "https://sydneycruises.co/circular-quay-vs-darling-harbour-cruises"
+    }
+  },
+  "sunset_and_dinner_jan_2_16_2_adults": [
+    {
+      "name": "Harbour Discovery Buffet Dinner",
+      "operator": "Sydney Princess Cruises",
+      "wharf": "Eastern Pontoon (Circular Quay)",
+      "ticket_2a_aud": 158,
+      "notes": "Lowest seated dinner fare from Circular Quay",
+      "url": "https://sydneycruises.co/boats/harbour-discovery-dinner"
+    },
+    {
+      "name": "Harbour Cocktail Cruise",
+      "operator": "Captain Cook Cruises",
+      "wharf": "King Street Wharf 1 (Darling Harbour)",
+      "ticket_2a_aud": 164,
+      "notes": "Sunset cocktail & harbour views",
+      "url": "https://sydneycruises.co/boats/harbour-cocktail-cruise"
+    },
+    {
+      "name": "Golden Glow Sunset Cruise",
+      "operator": "Sea Sydney Harbour",
+      "wharf": "Aquarium Wharf (Darling Harbour)",
+      "depart_return": "6:45 pm to 8:15 pm",
+      "ticket_2a_aud": 170,
+      "all_in_est_aud": 234,
+      "notes": "On water through 8:10 pm sunset; 1 drink incl.",
+      "url": "https://sydneycruises.co/boats/golden-glow-sunset"
+    },
+    {
+      "name": "Rhona H Sunset Sail",
+      "operator": "Red Schooner Ocean Adventure",
+      "wharf": "King Street Wharf 9 (Darling Harbour)",
+      "depart_return": "6:00 pm to 8:00 pm",
+      "ticket_2a_aud": 198,
+      "all_in_est_aud": 262,
+      "notes": "Historic timber schooner sunset sail",
+      "url": "https://sydneycruises.co/boats/rhona-h-sunset-sail"
+    },
+    {
+      "name": "Tall Ship Twilight Dinner",
+      "operator": "Sydney Harbour Tall Ships",
+      "wharf": "Campbell's Cove Jetty (The Rocks)",
+      "depart_return": "5:30 pm to 7:30 pm",
+      "ticket_2a_aud": 238,
+      "all_in_est_aud": 302,
+      "notes": "Early golden-hour sail under canvas",
+      "url": "https://sydneycruises.co/boats/tall-ship-twilight-dinner"
+    },
+    {
+      "name": "Journey Beyond Dinner Cruise (Welcome Drink)",
+      "operator": "Journey Beyond Cruise Sydney",
+      "wharf": "King Street Wharf 1 (Darling Harbour)",
+      "depart_return": "6:10 pm to 8:40 pm",
+      "ticket_2a_aud": 334,
+      "all_in_est_aud": 366,
+      "notes": "Full sunset + harbour lights; strict Wharf 1 check-in",
+      "url": "https://sydneycruises.co/boats/journey-beyond-dining-cruise"
+    },
+    {
+      "name": "Clearview Glass Boat Signature Dinner",
+      "operator": "Clearview Cruises",
+      "wharf": "King Street Wharf (Darling Harbour)",
+      "depart_return": "7:15 pm to 9:15 pm",
+      "ticket_2a_aud": 410,
+      "all_in_est_aud": 410,
+      "notes": "360-degree glass deck, wine pairing included, sunset + city lights",
+      "url": "https://sydneycruises.co/boats/clearview-glass-boat-dinner"
+    },
+    {
+      "name": "Journey Beyond All-Inclusive Dinner",
+      "operator": "Journey Beyond Cruise Sydney",
+      "wharf": "King Street Wharf 1 (Darling Harbour)",
+      "depart_return": "6:10 pm to 8:40 pm",
+      "ticket_2a_aud": 452,
+      "all_in_est_aud": 452,
+      "notes": "3-course dinner + full beverage package, sunset + lights",
+      "url": "https://sydneycruises.co/boats/journey-beyond-dinner"
+    }
+  ],
+  "family_school_holidays_jan_2_27_family_of_4": [
+    {
+      "name": "Harbour Highlights Sightseeing (80m)",
+      "operator": "Captain Cook Cruises",
+      "wharf": "Circular Quay Wharf 6",
+      "family_4_aud": 116,
+      "per_person_aud": 29,
+      "url": "https://sydneycruises.co/boats/harbour-highlights-express"
+    },
+    {
+      "name": "One-Hour Harbour Highlights (60m)",
+      "operator": "Fantasea Cruising Sydney",
+      "wharf": "Circular Quay Wharf 6",
+      "family_4_aud": 136,
+      "per_person_aud": 34,
+      "url": "https://sydneycruises.co/boats/harbour-highlights"
+    },
+    {
+      "name": "Hop-On Hop-Off 1-Day Ferry Pass",
+      "operator": "Captain Cook Cruises",
+      "wharf": "Circular Quay Wharf 6",
+      "family_4_aud": 148,
+      "per_person_aud": 37,
+      "url": "https://sydneycruises.co/boats/hop-on-hop-off-harbour-explorer"
+    },
+    {
+      "name": "90-Min Harbour Sightseeing",
+      "operator": "Captain Cook Cruises",
+      "wharf": "Circular Quay Wharf 6",
+      "family_4_aud": 172,
+      "per_person_aud": 43,
+      "url": "https://sydneycruises.co/boats/circular-quay-sightseeing"
+    },
+    {
+      "name": "Harbour Discovery & Tea (90m)",
+      "operator": "Sydney Princess Cruises",
+      "wharf": "Eastern Pontoon",
+      "family_4_aud": 196,
+      "per_person_aud": 49,
+      "url": "https://sydneycruises.co/boats/harbour-discovery"
+    },
+    {
+      "name": "Tall Ship Afternoon Sail (90m)",
+      "operator": "Sydney Harbour Tall Ships",
+      "wharf": "Campbell's Cove Jetty",
+      "family_4_aud": 236,
+      "per_person_aud": 59,
+      "url": "https://sydneycruises.co/boats/tall-ship-afternoon"
+    },
+    {
+      "name": "Golden Glow Sunset Cruise (90m)",
+      "operator": "Sea Sydney Harbour",
+      "wharf": "Aquarium Wharf",
+      "family_4_aud": 248,
+      "per_person_aud": 62,
+      "url": "https://sydneycruises.co/boats/golden-glow-sunset"
+    },
+    {
+      "name": "Taronga Zoo Entry + Return Ferry",
+      "operator": "Fantasea Cruising Sydney",
+      "wharf": "Circular Quay Wharf 6",
+      "family_4_aud": 254,
+      "per_person_aud": 63.5,
+      "url": "https://sydneycruises.co/boats/fantasea-taronga-zoo-ferry"
+    },
+    {
+      "name": "Taronga Zoo Entry + Express Ferry",
+      "operator": "Captain Cook Cruises",
+      "wharf": "Circular Quay Wharf 6",
+      "family_4_aud": 256,
+      "per_person_aud": 64,
+      "url": "https://sydneycruises.co/boats/taronga-zoo-express-ferry"
+    },
+    {
+      "name": "HarbourJet 30-Min Jet Blast",
+      "operator": "HarbourJet",
+      "wharf": "Cockle Bay Marina",
+      "family_4_aud": 268,
+      "per_person_aud": 67,
+      "url": "https://sydneycruises.co/boats/harbourjet-jet-blast-30"
+    },
+    {
+      "name": "Harbour Discovery Buffet Lunch",
+      "operator": "Sydney Princess Cruises",
+      "wharf": "Eastern Pontoon",
+      "family_4_aud": 276,
+      "per_person_aud": 69,
+      "url": "https://sydneycruises.co/boats/harbour-discovery-lunch"
+    }
+  ],
+  "disclosure": "Some of the links are from our partners. We might earn a commission if you click one."
+}
