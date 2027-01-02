@@ -212,3 +212,9 @@ Every public page on `sydneycruises.co` supports `Accept: text/markdown` content
 - Interactive live comparison & drinks/window-seat calculator: [Sydney Harbour Dinner, Sunset & Valentine's Cruises](https://sydneycruises.co/sydney-harbour-dinner-sunset-cruises?date=2027-02-14&utm_source=github&utm_medium=opendata&utm_campaign=valentines_2027)
 
 - **2027 BYO Sydney Harbour Cruises & Boat Hire (Live AUD Guide & JSON)**: [HTML Guide](https://founden-bot.github.io/sydney-cruises-open-data/byo-sydney-harbour-cruises-2027.html) · [JSON Dataset](https://raw.githubusercontent.com/founden-bot/sydney-cruises-open-data/main/data/byo-sydney-harbour-cruises-2027.json) · [Live Calculator](https://sydneycruises.co/byo-sydney-harbour-cruises)
+
+## January 2027 Downloadable Reference PDFs & Port Calls CSV (CC BY 4.0)
+
+- [January 2027 Sydney Cruise Ship Port Calls (32 Confirmed OPT, White Bay & Athol Bay Arrivals) Shore Excursion & Harbour Cruise AUD Guide (PDF)](https://founden-bot.github.io/sydney-cruises-open-data/pdfs/Sydney-Cruise-Ship-Port-Calls-Jan-2027-Shore-Guide.pdf)
+- [January 2027 Sydney Cruise Ship Port Calls (32 Confirmed Calls, CSV)](https://founden-bot.github.io/sydney-cruises-open-data/data/jan-2027-sydney-cruise-ship-port-calls.csv)
+- [Australia Day (26 Jan 2027) & Summer BYO Sydney Harbour Cruises Live AUD Break-Even Guide (PDF)](https://founden-bot.github.io/sydney-cruises-open-data/pdfs/Sydney-Harbour-Australia-Day-BYO-Cruises-2027-AUD-Guide.pdf)
