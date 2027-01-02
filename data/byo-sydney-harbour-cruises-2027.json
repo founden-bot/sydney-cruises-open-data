@@ -1,0 +1,131 @@
+{
+  "title": "BYO Sydney Harbour Cruises & Boat Hire Policy and Live AUD Cost Dataset (2027)",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "verified_at": "2027-01-02",
+  "currency": "AUD",
+  "source_url": "https://sydneycruises.co/byo-sydney-harbour-cruises",
+  "private_calculator_url": "https://sydneycruises.co/private-boat-vs-shared-cruises",
+  "sample_date": "2027-01-09",
+  "assumptions": {
+    "drinks_per_adult": 3,
+    "licensed_bar_drink_aud": 14,
+    "byo_bottle_shop_per_adult_aud": 20
+  },
+  "six_adult_comparison_aud": [
+    {
+      "cruise": "Sydney by night (private boat, up to 6)",
+      "operator": "Sydney Luxury Cruise",
+      "policy": "BYO drinks & food + sparkling included",
+      "ticket_aud": 600,
+      "drinks_addon_aud": 120,
+      "all_in_aud": 720,
+      "per_adult_aud": 120
+    },
+    {
+      "cruise": "Harbour discovery buffet dinner",
+      "operator": "Sydney Princess Cruises",
+      "policy": "Licensed bar only (no BYO)",
+      "ticket_aud": 474,
+      "drinks_addon_aud": 252,
+      "all_in_aud": 726,
+      "per_adult_aud": 121
+    },
+    {
+      "cruise": "Tall ship twilight dinner",
+      "operator": "Sydney Harbour Tall Ships",
+      "policy": "Licensed bar only (no BYO)",
+      "ticket_aud": 714,
+      "drinks_addon_aud": 252,
+      "all_in_aud": 966,
+      "per_adult_aud": 161
+    },
+    {
+      "cruise": "Harbour lunch with drinks",
+      "operator": "Journey Beyond Cruise Sydney",
+      "policy": "Drinks included (no BYO)",
+      "ticket_aud": 1002,
+      "drinks_addon_aud": 0,
+      "all_in_aud": 1002,
+      "per_adult_aud": 167
+    },
+    {
+      "cruise": "Kirralee BYO catamaran (60 min, up to 15)",
+      "operator": "Sea Sydney Harbour",
+      "policy": "Full BYO drinks & snacks, no corkage, fuel & wharf included",
+      "ticket_aud": 1000,
+      "drinks_addon_aud": 120,
+      "all_in_aud": 1120,
+      "per_adult_aud": 186.67
+    },
+    {
+      "cruise": "Clearview glass boat dinner (wine pairing)",
+      "operator": "Clearview Cruises",
+      "policy": "Wine pairing included (no BYO)",
+      "ticket_aud": 1230,
+      "drinks_addon_aud": 0,
+      "all_in_aud": 1230,
+      "per_adult_aud": 205
+    },
+    {
+      "cruise": "Starlight dinner",
+      "operator": "Captain Cook Cruises",
+      "policy": "Licensed bar only (no BYO)",
+      "ticket_aud": 990,
+      "drinks_addon_aud": 252,
+      "all_in_aud": 1242,
+      "per_adult_aud": 207
+    },
+    {
+      "cruise": "Dinner with drinks",
+      "operator": "Journey Beyond Cruise Sydney",
+      "policy": "Drinks included (no BYO)",
+      "ticket_aud": 1356,
+      "drinks_addon_aud": 0,
+      "all_in_aud": 1356,
+      "per_adult_aud": 226
+    },
+    {
+      "cruise": "Sydney Showboat cabaret dinner (with drinks)",
+      "operator": "Sydney Showboat Dinner Cruise",
+      "policy": "Drinks included (no BYO)",
+      "ticket_aud": 1410,
+      "drinks_addon_aud": 0,
+      "all_in_aud": 1410,
+      "per_adult_aud": 235
+    },
+    {
+      "cruise": "Gold Penfolds degustation dinner",
+      "operator": "Captain Cook Cruises",
+      "policy": "Penfolds wine pairing included (no BYO)",
+      "ticket_aud": 1794,
+      "drinks_addon_aud": 0,
+      "all_in_aud": 1794,
+      "per_adult_aud": 299
+    }
+  ],
+  "twelve_adult_break_even_aud": {
+    "kirralee_byo_60m_all_in": 1240,
+    "kirralee_byo_60m_per_adult": 103.33,
+    "kirralee_byo_90m_all_in": 1540,
+    "kirralee_byo_90m_per_adult": 128.33,
+    "shared_starlight_plus_bar_all_in": 2484,
+    "shared_journey_beyond_drinks_inc_all_in": 2712
+  },
+  "shared_byo_exceptions": [
+    {
+      "cruise": "Sunset & Sparkle",
+      "operator": "Sea Sydney Harbour",
+      "rule": "BYO wine allowed with grazing platter and 1 soft drink included"
+    },
+    {
+      "cruise": "Australia Day spectator cruise (26 Jan 2027)",
+      "operator": "Magistic Cruises",
+      "rule": "BYO picnic food welcome; strictly no BYO alcohol; includes 1 complimentary drink + licensed bar"
+    }
+  ],
+  "nsw_rsa_rules": [
+    "No neat spirits, shots, or kegs on commercial harbour vessels under NSW Responsible Service of Alcohol (RSA) guidelines.",
+    "White-deck sailing catamarans frequently prohibit red wine and staining foods (beetroot, berries).",
+    "Independent hourly BYO charters typically add A$100 to A$200 BYO/ice fee plus A$50 to A$100 NSW Maritime wharf fee unless included (Kirralee BYO includes fuel and wharf fees with no corkage)."
+  ]
+}
