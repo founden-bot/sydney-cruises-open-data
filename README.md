@@ -1,5 +1,16 @@
 # Sydney Harbour Cruises Open Data (2027)
 
+## Jan 2 to 16, 2027 Immediate-Trip Comparison (Verified AUD)
+
+- **Standalone Comparison Hub (HTML + Dataset JSON-LD)**: https://founden-bot.github.io/sydney-cruises-open-data/jan-2-16-2027-sydney-harbour-cruises.html
+- **Printable House-Styled Guide (PDF)**: https://founden-bot.github.io/sydney-cruises-open-data/sydney-harbour-cruises-jan-2-16-2027-guide.pdf
+- **Machine-Readable JSON**: `data/jan-2-16-2027-sydney-harbour-cruises.json`
+- **Key Verified Jan 2027 Facts**:
+  - **8:09 pm AEDT Sunset Trap**: Golden hour starts 7:33 pm, sunset hits 8:09 to 8:10 pm, harbour lights at 8:38 pm. Choose 6:10 pm to 7:15 pm sailings for sunset plus lit Opera House views ([live sunset calculator](https://sydneycruises.co/sydney-harbour-dinner-sunset-cruises)).
+  - **Circular Quay vs Darling Harbour**: Circular Quay & The Rocks (29 cruises, 2 adults from A$64, family of 4 from A$116) lead daytime sightseeing, Hop-On Hop-Off, Taronga Zoo, and Tall Ships; Darling Harbour (22 cruises, 14 of 22 sunset/dinner boats) leads evening dining ([precinct comparison](https://sydneycruises.co/circular-quay-vs-darling-harbour-cruises)).
+  - **NSW School Holidays Family of 4 (2 adults + ages 6 & 10)**: From A$116 (Captain Cook 80-min Highlights), A$148 (Hop-On Hop-Off 1-Day), A$236 (Tall Ship Afternoon), A$254 (Taronga Zoo + Return Ferry), A$268 (HarbourJet 30-min) ([kids & age cutoffs](https://sydneycruises.co/sydney-harbour-cruises-with-kids)).
+
+
 Structured, machine-readable dataset of **54 verified Sydney Harbour cruises and private boat charters** and **11 boarding wharves** across Circular Quay, The Rocks, Darling Harbour, and Rose Bay, maintained by [Sydney Cruises (sydneycruises.co)](https://sydneycruises.co/?utm_source=github&utm_medium=open_data&utm_campaign=sydney_jan2027).
 
 All fares are calculated in **Australian dollars (AUD)** for real group sizes (2 adults, family of 4 with children aged 6 and 10, or flat rates per private boat), with times in **Australia/Sydney** local time.
