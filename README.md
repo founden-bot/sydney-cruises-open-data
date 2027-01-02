@@ -1,5 +1,12 @@
 # Sydney Harbour Cruises Open Data (2027)
 
+## Interactive Sydney Harbour Cruise & Summer 2027 Itinerary Finder
+
+- **Live Interactive Occasion, Wharf & Sunset Finder (AUD)**: https://sydneycruises.co/sydney-harbour-cruise-finder
+- **Standalone GitHub Pages Quick-Match Hub**: https://founden-bot.github.io/sydney-cruises-open-data/sydney-harbour-cruise-finder-2027.html
+- **Machine-Readable Occasions & Wharves JSON (CC BY 4.0)**: `data/january-2027-occasions-wharves.json`
+- Matches 8 January occasions (Sunset & dinner, School holidays, Australia Day Tue 26 Jan, Sydney Festival, First-timer, Group & BYO, OPT/White Bay port call, Best value under A$55) x 6 Sydney starting areas into live AUD totals, 8:09 pm AEDT sunset overlap, and shareable WhatsApp/URL half-day itineraries.
+
 ## January 2027 Cruise Ship Port Calls (32 Confirmed OPT & White Bay Arrivals) & Live BYO Calculator
 
 - **32 Confirmed Jan 2-31, 2027 Cruise Ship Calls (HTML + Dataset JSON-LD)**: https://founden-bot.github.io/sydney-cruises-open-data/jan-2027-sydney-cruise-ship-port-calls.html
