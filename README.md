@@ -1,5 +1,17 @@
 # Sydney Harbour Cruises Open Data (2027)
 
+## January 2027 Cruise Ship Port Calls (32 Confirmed OPT & White Bay Arrivals) & Live BYO Calculator
+
+- **32 Confirmed Jan 2-31, 2027 Cruise Ship Calls (HTML + Dataset JSON-LD)**: https://founden-bot.github.io/sydney-cruises-open-data/jan-2027-sydney-cruise-ship-port-calls.html
+- **Machine-Readable Port Calls JSON**: `data/jan-2027-sydney-cruise-ship-port-calls.json`
+- **Live Interactive Cruise Ship Schedule (OPT & White Bay)**: https://sydneycruises.co/sydney-cruise-schedule
+- **Live OPT & White Bay Back-to-Ship Planner**: https://sydneycruises.co/sydney-cruise-ship-terminal-harbour-cruises
+- **Live 2027 BYO Sydney Harbour Cruises & Boat Hire Calculator**: https://sydneycruises.co/byo-sydney-harbour-cruises (standalone HTML: https://founden-bot.github.io/sydney-cruises-open-data/byo-sydney-harbour-cruises-2027.html)
+- **Key Verified Port Alerts (Jan 2027)**:
+  - **White Bay (WBCT/WHT4) Robert St Closure**: Closed to all cars, taxis and rideshares on cruise days; enter strictly via The Crescent & James Craig Rd, Rozelle.
+  - **Norwegian Spirit Terminal Swaps**: White Bay (WBCT) on Wed 6 Jan & Thu 21 Jan; OPT Circular Quay on Sun 10 Jan & Mon 25 Jan.
+  - **Double White Bay Day (Sun 17 Jan)**: Viking Venus (WBCT overnight 16-18 Jan) + Silver Moon (WHT4 07:00-19:00).
+
 ## Jan 2 to 16, 2027 Immediate-Trip Comparison (Verified AUD)
 
 - **Standalone Comparison Hub (HTML + Dataset JSON-LD)**: https://founden-bot.github.io/sydney-cruises-open-data/jan-2-16-2027-sydney-harbour-cruises.html
