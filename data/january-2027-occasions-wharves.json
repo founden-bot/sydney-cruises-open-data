@@ -1,0 +1,108 @@
+{
+  "dataset": "Sydney Harbour Cruise & Summer 2027 Occasion/Wharf Matcher",
+  "license": "CC BY 4.0",
+  "updated_at": "2027-01-02",
+  "source_url": "https://sydneycruises.co/sydney-harbour-cruise-finder",
+  "january_solar_aedt": {
+    "golden_hour": "7:33 pm AEDT",
+    "sunset": "8:09 pm AEDT",
+    "harbour_lights": "8:38 pm AEDT",
+    "note": "Early 5:00 pm dinners finish in daylight; 5:30 pm twilight tall ships, 6:10 pm dining cruises, and 7:00-7:30 pm dinners catch sunset and illuminated Opera House views."
+  },
+  "occasions": [
+    {
+      "id": "sunset-dinner",
+      "label": "Sunset & harbour dinner",
+      "default_guests": 2,
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=sunset-dinner&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    },
+    {
+      "id": "school-holidays",
+      "label": "School holidays & family day (Jan 2-27)",
+      "default_guests": 4,
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=school-holidays&adults=2&kids=2&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    },
+    {
+      "id": "australia-day",
+      "label": "Australia Day (Tue 26 Jan 2027)",
+      "date": "2027-01-26",
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=australia-day&date=2027-01-26&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    },
+    {
+      "id": "sydney-festival",
+      "label": "Sydney Festival (Jan 7-26) & Opera House evening",
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=sydney-festival&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    },
+    {
+      "id": "first-timer",
+      "label": "First-time Sydney Harbour highlights",
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=first-timer&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    },
+    {
+      "id": "group-byo",
+      "label": "Group celebration, birthday & BYO boat charter",
+      "default_guests": 8,
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=group-byo&adults=8&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    },
+    {
+      "id": "port-day",
+      "label": "Cruise ship port call (OPT & White Bay)",
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=port-day&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    },
+    {
+      "id": "budget-day",
+      "label": "Best value under A$55 per adult",
+      "finder_url": "https://sydneycruises.co/sydney-harbour-cruise-finder?occasion=budget-day&utm_source=github_open_data&utm_medium=dataset&utm_campaign=jan2027_finder"
+    }
+  ],
+  "starting_areas": [
+    {
+      "id": "circular-quay",
+      "label": "Circular Quay, The Rocks & Opera House",
+      "wharves": [
+        "Circular Quay Wharf 6",
+        "Eastern Pontoon",
+        "Campbell's Cove Jetty",
+        "Man O' War Steps",
+        "Commissioners Steps MCA"
+      ]
+    },
+    {
+      "id": "darling-harbour",
+      "label": "Darling Harbour, Barangaroo & CBD",
+      "wharves": [
+        "King Street Wharf 1",
+        "King Street Wharf 9",
+        "Aquarium Wharf",
+        "Cockle Bay Marina"
+      ]
+    },
+    {
+      "id": "eastern-suburbs",
+      "label": "Bondi, Rose Bay & Eastern Suburbs",
+      "wharves": [
+        "Rose Bay Wharf",
+        "Circular Quay Wharf 6",
+        "Eastern Pontoon"
+      ]
+    },
+    {
+      "id": "opt-terminal",
+      "label": "Overseas Passenger Terminal (OPT)",
+      "wharves": [
+        "Campbell's Cove Jetty",
+        "Circular Quay Wharf 6",
+        "Eastern Pontoon"
+      ]
+    },
+    {
+      "id": "white-bay",
+      "label": "White Bay Cruise Terminal",
+      "wharves": [
+        "King Street Wharf 1",
+        "King Street Wharf 9",
+        "Aquarium Wharf"
+      ]
+    }
+  ]
+}
